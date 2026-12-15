@@ -1,0 +1,2186 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T18:05:48",
+  "stats": {
+    "total_items": 35,
+    "high_importance": 4,
+    "medium_importance": 31,
+    "categories_covered": 6
+  },
+  "top_stories": [
+    {
+      "id": "https://news.crunchbase.com/?p=94525",
+      "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+      "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "A relatively small crop of U.S. venture-backed IPOs delivered record proceeds in 2026, boosted by historic offerings from SpaceX and Anthropic. But as we near year-end, how are these and other market entrants holding up? Overall, the big names are closing strong. Shares of the first- and second- highest valuation market newcomers of all time — the aforementioned SpaceX and Anthropic — are both up from their initial IPO prices. Aftermarket performance of more traditionally-sized offerings, meanwhile, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns. The headliners Still, the companies that raised most of this year’s IPO proceeds are doing just fine. Anthropic stock looks particularly strong, hitting its all-time high this week. Shares are up about 50% from their post-IPO low last month, setting a recent market capitalization around $1.64 trillion. SpaceX is also no slacker. The provider of rockets and launch services, satellite broadband, social media and AI, was recently valued around $2 trillion. That’s down from its prior highs but still respectively above where it first priced shares in June. Anthropic and SpaceX raised about $180 billion combined in their IPOs, so really they’re most of the market. All other venture-backed U.S. IPOs together raised less than $25 billion, per Crunchbase data. Other sizable deals Besides those two headliners, another 26 venture-backed companies debuted 1 on Nasdaq or the New York Stock Exchange at initial valuations of $1 billion or more, per Crunchbase data. Of those, 10 companies carried out IPOs at initial valuations of $3 billion or more, which we list below: Looking at aftermarket performance, there are a number of laggards on that list. Chip designer Cerebras Systems is one of the standout disappointments, with shares down about two-thirds from the first-day closing price and also well below the offer price. It’s the year’",
+      "published": "2026-12-15T12:00:50+00:00",
+      "published_dt": "2026-12-15T12:00:50+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$180 billion",
+          "$25 billion",
+          "$1 billion",
+          "$3 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results (Crunchbase News) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Crunchbase News 报道：Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198486",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "published": "2026-12-15T14:00:00+00:00",
+      "published_dt": "2026-12-15T14:00:00+00:00",
+      "score": 8.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "创业公司",
+      "entities": {
+        "companies": [
+          "Y Combinator"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$15M",
+          "$7.5 million"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Freebuff raises $15M as it bets ads can pay for free AI tools (TechCrunch AI) highlights a notable AI development with score 8.9.",
+      "summary_zh": "TechCrunch AI 报道：Freebuff raises $15M as it bets ads can pay for free AI tools，综合评分 8.9，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": "Interconnects (Nathan Lambert)",
+      "source_type": "rss",
+      "content": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends:An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.A large surge in adoption of local models, e.g. GGML Universal File (GGUF)1 — the most popular format for local models.This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM).ShareTo start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs:Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.Every HTTP request to these files, including GET and HEAD, will be counted as a do",
+      "published": "2026-12-15T12:02:51+00:00",
+      "published_dt": "2026-12-15T12:02:51+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [
+          "Hugging Face"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "Can you trust Hugging Face downloads as a metric of success? (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+      "summary_zh": "Interconnects (Nathan Lambert) 报道：Can you trust Hugging Face downloads as a metric of success?，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "content": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesIIS and the designation CVE-2026-142748, allows attackers to execute malicious code on IIS, the webserver included in Windows. Its severity is rated at 9.8 out of a possible 10. As reported last week, NemesIIS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release. As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised. The threat is dire Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence of that recommendation. Starting Friday, researchers discovered yet more casualties. According to reports here, here, and here, hackers had exploited NemesIIS to infect as many as 90 .gov sites in the US with webshells that gave persistent administrative control over the servers. A fourth report said that nearly 600 NemesIIS-spawned webshells had been found on commercial, educational, government, and healthcare-related infrastructure.Read full article Comments",
+      "published": "2026-12-14T21:38:06+00:00",
+      "published_dt": "2026-12-14T21:38:06+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Microsoft"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "One of the most critical Windows vulnerabilities ever keeps getting hammered (Ars Technica) highlights a notable AI development with score 8.5.",
+      "summary_zh": "Ars Technica 报道：One of the most critical Windows vulnerabilities ever keeps getting hammered，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    }
+  ],
+  "categories": {
+    "技术突破": {
+      "name_en": "Technical Breakthroughs",
+      "emoji": "🔬",
+      "count": 3,
+      "items": [
+        {
+          "id": "https://www.qbitai.com/?p=517263",
+          "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+          "url": "https://www.qbitai.com/2026/12/517263.html",
+          "source": "量子位",
+          "source_type": "rss",
+          "content": "AI动作戏迈入专业影视级",
+          "published": "2026-12-15T01:58:15+00:00",
+          "published_dt": "2026-12-15T01:58:15+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "SOTA"
+            ]
+          },
+          "summary_en": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏 (量子位) highlights a notable AI development with score 6.1.",
+          "summary_zh": "量子位 报道：AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198487",
+          "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+          "published": "2026-12-15T12:00:00+00:00",
+          "published_dt": "2026-12-15T12:00:00+00:00",
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "inference"
+            ]
+          },
+          "summary_en": "Neuralwatt says it can double inference capacity without new power plants — here’s how (TechCrunch AI) highlights a notable AI development with score 5.8.",
+          "summary_zh": "TechCrunch AI 报道：Neuralwatt says it can double inference capacity without new power plants — here’s how，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50894420",
+          "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-14T18:25:33+00:00",
+          "published_dt": "2026-12-14T18:25:33+00:00",
+          "hn_score": 308,
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Wait till AI turns its attention to papers in the humanities and social sciences (Hacker News) highlights a notable AI development with score 5.8.",
+          "summary_zh": "Hacker News 报道：Wait till AI turns its attention to papers in the humanities and social sciences，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "投融资": {
+      "name_en": "Funding & Investment",
+      "emoji": "💰",
+      "count": 5,
+      "items": [
+        {
+          "id": "https://news.crunchbase.com/?p=94525",
+          "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+          "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+          "source": "Crunchbase News",
+          "source_type": "rss",
+          "content": "A relatively small crop of U.S. venture-backed IPOs delivered record proceeds in 2026, boosted by historic offerings from SpaceX and Anthropic. But as we near year-end, how are these and other market entrants holding up? Overall, the big names are closing strong. Shares of the first- and second- highest valuation market newcomers of all time — the aforementioned SpaceX and Anthropic — are both up from their initial IPO prices. Aftermarket performance of more traditionally-sized offerings, meanwhile, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns. The headliners Still, the companies that raised most of this year’s IPO proceeds are doing just fine. Anthropic stock looks particularly strong, hitting its all-time high this week. Shares are up about 50% from their post-IPO low last month, setting a recent market capitalization around $1.64 trillion. SpaceX is also no slacker. The provider of rockets and launch services, satellite broadband, social media and AI, was recently valued around $2 trillion. That’s down from its prior highs but still respectively above where it first priced shares in June. Anthropic and SpaceX raised about $180 billion combined in their IPOs, so really they’re most of the market. All other venture-backed U.S. IPOs together raised less than $25 billion, per Crunchbase data. Other sizable deals Besides those two headliners, another 26 venture-backed companies debuted 1 on Nasdaq or the New York Stock Exchange at initial valuations of $1 billion or more, per Crunchbase data. Of those, 10 companies carried out IPOs at initial valuations of $3 billion or more, which we list below: Looking at aftermarket performance, there are a number of laggards on that list. Chip designer Cerebras Systems is one of the standout disappointments, with shares down about two-thirds from the first-day closing price and also well below the offer price. It’s the year’",
+          "published": "2026-12-15T12:00:50+00:00",
+          "published_dt": "2026-12-15T12:00:50+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$180 billion",
+              "$25 billion",
+              "$1 billion",
+              "$3 billion"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results (Crunchbase News) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Crunchbase News 报道：Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056516",
+          "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed … Read the full story at The Verge.",
+          "published": "2026-12-15T16:46:04+00:00",
+          "published_dt": "2026-12-15T16:46:04+00:00",
+          "score": 7.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [
+              "$13 million",
+              "$5 million"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping (The Verge AI) highlights a notable AI development with score 7.9.",
+          "summary_zh": "The Verge AI 报道：Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping，综合评分 7.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198430",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Perplexity's pivot to enterprise AI is working.",
+          "published": "2026-12-14T20:41:52+00:00",
+          "published_dt": "2026-12-14T20:41:52+00:00",
+          "score": 7.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "NVIDIA",
+              "Perplexity"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$35B"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Perplexity raises at $35B valuation with participation from Nvidia (TechCrunch AI) highlights a notable AI development with score 7.3.",
+          "summary_zh": "TechCrunch AI 报道：Perplexity raises at $35B valuation with participation from Nvidia，综合评分 7.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1049455",
+          "title": "In 2026, AI entertainment was still too sloppy for its own good",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing. Few … Read the full story at The Verge.",
+          "published": "2026-12-15T12:00:00+00:00",
+          "published_dt": "2026-12-15T12:00:00+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "In 2026, AI entertainment was still too sloppy for its own good (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：In 2026, AI entertainment was still too sloppy for its own good，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198726",
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+          "published": "2026-12-15T12:41:58+00:00",
+          "published_dt": "2026-12-15T12:41:58+00:00",
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "Meta"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct (TechCrunch AI) highlights a notable AI development with score 5.8.",
+          "summary_zh": "TechCrunch AI 报道：UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "创业公司": {
+      "name_en": "AI Startups",
+      "emoji": "🚀",
+      "count": 1,
+      "items": [
+        {
+          "id": "https://techcrunch.com/?p=3198486",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "published": "2026-12-15T14:00:00+00:00",
+          "published_dt": "2026-12-15T14:00:00+00:00",
+          "score": 8.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "创业公司",
+          "entities": {
+            "companies": [
+              "Y Combinator"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$15M",
+              "$7.5 million"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Freebuff raises $15M as it bets ads can pay for free AI tools (TechCrunch AI) highlights a notable AI development with score 8.9.",
+          "summary_zh": "TechCrunch AI 报道：Freebuff raises $15M as it bets ads can pay for free AI tools，综合评分 8.9，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "产品发布": {
+      "name_en": "Product Launches",
+      "emoji": "📦",
+      "count": 10,
+      "items": [
+        {
+          "id": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+          "source": "Ars Technica",
+          "source_type": "rss",
+          "content": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesIIS and the designation CVE-2026-142748, allows attackers to execute malicious code on IIS, the webserver included in Windows. Its severity is rated at 9.8 out of a possible 10. As reported last week, NemesIIS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release. As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised. The threat is dire Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence of that recommendation. Starting Friday, researchers discovered yet more casualties. According to reports here, here, and here, hackers had exploited NemesIIS to infect as many as 90 .gov sites in the US with webshells that gave persistent administrative control over the servers. A fourth report said that nearly 600 NemesIIS-spawned webshells had been found on commercial, educational, government, and healthcare-related infrastructure.Read full article Comments",
+          "published": "2026-12-14T21:38:06+00:00",
+          "published_dt": "2026-12-14T21:38:06+00:00",
+          "score": 8.5,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "Microsoft"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "One of the most critical Windows vulnerabilities ever keeps getting hammered (Ars Technica) highlights a notable AI development with score 8.5.",
+          "summary_zh": "Ars Technica 报道：One of the most critical Windows vulnerabilities ever keeps getting hammered，综合评分 8.5，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056406",
+          "title": "Public’s new trading platform is built around AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil … Read the full story at The Verge.",
+          "published": "2026-12-15T16:03:16+00:00",
+          "published_dt": "2026-12-15T16:03:16+00:00",
+          "score": 7.7,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "RAG"
+            ]
+          },
+          "summary_en": "Public’s new trading platform is built around AI (The Verge AI) highlights a notable AI development with score 7.7.",
+          "summary_zh": "The Verge AI 报道：Public’s new trading platform is built around AI，综合评分 7.7，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1055729",
+          "title": "Apple is delaying Siri Recap and Live Rewind",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas. Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intellig … Read the full story at The Verge.",
+          "published": "2026-12-14T18:16:12+00:00",
+          "published_dt": "2026-12-14T18:16:12+00:00",
+          "score": 7.7,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Apple is delaying Siri Recap and Live Rewind (The Verge AI) highlights a notable AI development with score 7.7.",
+          "summary_zh": "The Verge AI 报道：Apple is delaying Siri Recap and Live Rewind，综合评分 7.7，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198439",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+          "published": "2026-12-14T19:32:28+00:00",
+          "published_dt": "2026-12-14T19:32:28+00:00",
+          "score": 7.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update (TechCrunch AI) highlights a notable AI development with score 7.1.",
+          "summary_zh": "TechCrunch AI 报道：Apple says Siri Recap and Live Rewind won’t ship with its latest software update，综合评分 7.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
+          "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein. Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram. The model keeps watching while it acts. The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed. So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2, at similar accuracy. A brief history of codex Computer Use: AI Twitter RecapTop Story: OpenAI Skydive launch, real-time voice-driven computer useWhat happenedOn Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature.Teaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream (@gdb, @BorisMPower) tagged \"Use your computer at the speed of thought\". @kimmonismus noted the \"instant computer use\" rumors were confirmed. Official launch post (@OpenAI, ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\" How to use it (@OpenAI): Update the desktop app and click the new icon bottom-left, next to your profile. It can start acting while you are still talking. You can switch between voice and text at any time. Codex integration (@OpenAIDevs): Skydive also ships in the",
+          "published": "2026-12-15T07:03:53+00:00",
+          "published_dt": "2026-12-15T07:03:53+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "RAG",
+              "agent"
+            ]
+          },
+          "summary_en": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use (Latent Space) highlights a notable AI development with score 6.9.",
+          "summary_zh": "Latent Space 报道：[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+          "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+          "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube, datasette, sqlite-utils",
+          "published": "2026-12-14T23:52:55+00:00",
+          "published_dt": "2026-12-14T23:52:55+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) (Simon Willison) highlights a notable AI development with score 6.9.",
+          "summary_zh": "Simon Willison 报道：Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1055610",
+          "title": "Apple’s iOS 27.3 update expands Siri AI",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
+          "published": "2026-12-14T18:32:19+00:00",
+          "published_dt": "2026-12-14T18:32:19+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Apple’s iOS 27.3 update expands Siri AI (The Verge AI) highlights a notable AI development with score 6.9.",
+          "summary_zh": "The Verge AI 报道：Apple’s iOS 27.3 update expands Siri AI，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198785",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "published": "2026-12-15T15:11:14+00:00",
+          "published_dt": "2026-12-15T15:11:14+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "NVIDIA"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Nvidia reportedly pauses AI chip shipments to China (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：Nvidia reportedly pauses AI chip shipments to China，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198614",
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+          "published": "2026-12-15T00:46:47+00:00",
+          "published_dt": "2026-12-15T00:46:47+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056001",
+          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to the public in beta. In an interview with The Verg … Read the full story at The Verge.",
+          "published": "2026-12-15T16:30:00+00:00",
+          "published_dt": "2026-12-15T16:30:00+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Microsoft"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Former Microsoft exec Joe Belfiore is back with a new AI app (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：Former Microsoft exec Joe Belfiore is back with a new AI app，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "行业动态": {
+      "name_en": "Industry Trends",
+      "emoji": "📊",
+      "count": 10,
+      "items": [
+        {
+          "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+          "published": "2026-12-15T08:00:00+00:00",
+          "published_dt": "2026-12-15T08:00:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "How Meesho lets AI clear low-risk pull requests (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：How Meesho lets AI clear low-risk pull requests，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://openai.com/index/enterprise-ai-in-2027",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "published": "2026-12-15T06:00:00+00:00",
+          "published_dt": "2026-12-15T06:00:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "AI use is accelerating. So is the gap between companies. (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：AI use is accelerating. So is the gap between companies.，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50899404",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-15T00:41:50+00:00",
+          "published_dt": "2026-12-15T00:41:50+00:00",
+          "hn_score": 851,
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling (Hacker News) highlights a notable AI development with score 6.0.",
+          "summary_zh": "Hacker News 报道：GPT-6.3 Astra is a beast at video creation and 3D modeling，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://openai.com/index/norad-tracks-santa-2026",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+          "published": "2026-12-14T20:00:00+00:00",
+          "published_dt": "2026-12-14T20:00:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T18:00:53+00:00",
+          "published_dt": "2026-12-15T18:00:53+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "NVIDIA"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T15:47:52+00:00",
+          "published_dt": "2026-12-15T15:47:52+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T15:13:08+00:00",
+          "published_dt": "2026-12-15T15:13:08+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Building Robust and Domain-Adapted Tabular Foundation Models (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：Building Robust and Domain-Adapted Tabular Foundation Models，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/diffusersjs",
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T00:00:00+00:00",
+          "published_dt": "2026-12-15T00:00:00+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Introducing Diffusers.js: local image, video and music generation in your browser (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：Introducing Diffusers.js: local image, video and music generation in your browser，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/phonon-small",
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T00:00:00+00:00",
+          "published_dt": "2026-12-15T00:00:00+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198723",
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+          "published": "2026-12-15T12:24:20+00:00",
+          "published_dt": "2026-12-15T12:24:20+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Claude now lets you create widgets on iOS and Android (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：Claude now lets you create widgets on iOS and Android，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "开源生态": {
+      "name_en": "Open Source",
+      "emoji": "🌐",
+      "count": 3,
+      "items": [
+        {
+          "id": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+          "title": "Can you trust Hugging Face downloads as a metric of success?",
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+          "source": "Interconnects (Nathan Lambert)",
+          "source_type": "rss",
+          "content": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends:An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.A large surge in adoption of local models, e.g. GGML Universal File (GGUF)1 — the most popular format for local models.This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM).ShareTo start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs:Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.Every HTTP request to these files, including GET and HEAD, will be counted as a do",
+          "published": "2026-12-15T12:02:51+00:00",
+          "published_dt": "2026-12-15T12:02:51+00:00",
+          "score": 8.5,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [
+              "Hugging Face"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "Can you trust Hugging Face downloads as a metric of success? (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+          "summary_zh": "Interconnects (Nathan Lambert) 报道：Can you trust Hugging Face downloads as a metric of success?，综合评分 8.5，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "github-sponsors-explore",
+          "title": "sponsors/explore",
+          "url": "https://github.com/sponsors/explore",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-15T18:05:45.010582+00:00",
+          "published_dt": "2026-12-15T18:05:45.010582+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "github-trending-developers",
+          "title": "trending/developers",
+          "url": "https://github.com/trending/developers",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-15T18:05:45.010582+00:00",
+          "published_dt": "2026-12-15T18:05:45.010582+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    }
+  },
+  "all_items": [
+    {
+      "id": "https://news.crunchbase.com/?p=94525",
+      "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+      "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "A relatively small crop of U.S. venture-backed IPOs delivered record proceeds in 2026, boosted by historic offerings from SpaceX and Anthropic. But as we near year-end, how are these and other market entrants holding up? Overall, the big names are closing strong. Shares of the first- and second- highest valuation market newcomers of all time — the aforementioned SpaceX and Anthropic — are both up from their initial IPO prices. Aftermarket performance of more traditionally-sized offerings, meanwhile, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns. The headliners Still, the companies that raised most of this year’s IPO proceeds are doing just fine. Anthropic stock looks particularly strong, hitting its all-time high this week. Shares are up about 50% from their post-IPO low last month, setting a recent market capitalization around $1.64 trillion. SpaceX is also no slacker. The provider of rockets and launch services, satellite broadband, social media and AI, was recently valued around $2 trillion. That’s down from its prior highs but still respectively above where it first priced shares in June. Anthropic and SpaceX raised about $180 billion combined in their IPOs, so really they’re most of the market. All other venture-backed U.S. IPOs together raised less than $25 billion, per Crunchbase data. Other sizable deals Besides those two headliners, another 26 venture-backed companies debuted 1 on Nasdaq or the New York Stock Exchange at initial valuations of $1 billion or more, per Crunchbase data. Of those, 10 companies carried out IPOs at initial valuations of $3 billion or more, which we list below: Looking at aftermarket performance, there are a number of laggards on that list. Chip designer Cerebras Systems is one of the standout disappointments, with shares down about two-thirds from the first-day closing price and also well below the offer price. It’s the year’",
+      "published": "2026-12-15T12:00:50+00:00",
+      "published_dt": "2026-12-15T12:00:50+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$180 billion",
+          "$25 billion",
+          "$1 billion",
+          "$3 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results (Crunchbase News) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Crunchbase News 报道：Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198486",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "published": "2026-12-15T14:00:00+00:00",
+      "published_dt": "2026-12-15T14:00:00+00:00",
+      "score": 8.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "创业公司",
+      "entities": {
+        "companies": [
+          "Y Combinator"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$15M",
+          "$7.5 million"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Freebuff raises $15M as it bets ads can pay for free AI tools (TechCrunch AI) highlights a notable AI development with score 8.9.",
+      "summary_zh": "TechCrunch AI 报道：Freebuff raises $15M as it bets ads can pay for free AI tools，综合评分 8.9，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": "Interconnects (Nathan Lambert)",
+      "source_type": "rss",
+      "content": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends:An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.A large surge in adoption of local models, e.g. GGML Universal File (GGUF)1 — the most popular format for local models.This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM).ShareTo start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs:Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.Every HTTP request to these files, including GET and HEAD, will be counted as a do",
+      "published": "2026-12-15T12:02:51+00:00",
+      "published_dt": "2026-12-15T12:02:51+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [
+          "Hugging Face"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "Can you trust Hugging Face downloads as a metric of success? (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+      "summary_zh": "Interconnects (Nathan Lambert) 报道：Can you trust Hugging Face downloads as a metric of success?，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "content": "New rounds of attacks targeting a critical Windows vulnerability emerged over the weekend as hackers—likely using powerful AI-assisted frameworks—breached dozens of government sites and hundreds of third-party systems in the US, researchers are reporting. The vulnerability, tracked under the name NemesIIS and the designation CVE-2026-142748, allows attackers to execute malicious code on IIS, the webserver included in Windows. Its severity is rated at 9.8 out of a possible 10. As reported last week, NemesIIS attacks began within hours of Microsoft patching it on Tuesday as part of its monthly update release. As of Thursday, researchers at Huntress said more than 3,000 servers in 2,724 customer organizations had been “impacted.” Defenders said that any server that hadn’t installed the patch within the first several hours of its release should consider themselves compromised. The threat is dire Over the weekend, researchers tracked fresh waves of attacks that underscored the prudence of that recommendation. Starting Friday, researchers discovered yet more casualties. According to reports here, here, and here, hackers had exploited NemesIIS to infect as many as 90 .gov sites in the US with webshells that gave persistent administrative control over the servers. A fourth report said that nearly 600 NemesIIS-spawned webshells had been found on commercial, educational, government, and healthcare-related infrastructure.Read full article Comments",
+      "published": "2026-12-14T21:38:06+00:00",
+      "published_dt": "2026-12-14T21:38:06+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Microsoft"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "One of the most critical Windows vulnerabilities ever keeps getting hammered (Ars Technica) highlights a notable AI development with score 8.5.",
+      "summary_zh": "Ars Technica 报道：One of the most critical Windows vulnerabilities ever keeps getting hammered，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056516",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed … Read the full story at The Verge.",
+      "published": "2026-12-15T16:46:04+00:00",
+      "published_dt": "2026-12-15T16:46:04+00:00",
+      "score": 7.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$13 million",
+          "$5 million"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping (The Verge AI) highlights a notable AI development with score 7.9.",
+      "summary_zh": "The Verge AI 报道：Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping，综合评分 7.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056406",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil … Read the full story at The Verge.",
+      "published": "2026-12-15T16:03:16+00:00",
+      "published_dt": "2026-12-15T16:03:16+00:00",
+      "score": 7.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "RAG"
+        ]
+      },
+      "summary_en": "Public’s new trading platform is built around AI (The Verge AI) highlights a notable AI development with score 7.7.",
+      "summary_zh": "The Verge AI 报道：Public’s new trading platform is built around AI，综合评分 7.7，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1055729",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas. Originally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intellig … Read the full story at The Verge.",
+      "published": "2026-12-14T18:16:12+00:00",
+      "published_dt": "2026-12-14T18:16:12+00:00",
+      "score": 7.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Apple is delaying Siri Recap and Live Rewind (The Verge AI) highlights a notable AI development with score 7.7.",
+      "summary_zh": "The Verge AI 报道：Apple is delaying Siri Recap and Live Rewind，综合评分 7.7，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198430",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Perplexity's pivot to enterprise AI is working.",
+      "published": "2026-12-14T20:41:52+00:00",
+      "published_dt": "2026-12-14T20:41:52+00:00",
+      "score": 7.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "NVIDIA",
+          "Perplexity"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$35B"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Perplexity raises at $35B valuation with participation from Nvidia (TechCrunch AI) highlights a notable AI development with score 7.3.",
+      "summary_zh": "TechCrunch AI 报道：Perplexity raises at $35B valuation with participation from Nvidia，综合评分 7.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198439",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "published": "2026-12-14T19:32:28+00:00",
+      "published_dt": "2026-12-14T19:32:28+00:00",
+      "score": 7.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update (TechCrunch AI) highlights a notable AI development with score 7.1.",
+      "summary_zh": "TechCrunch AI 报道：Apple says Siri Recap and Live Rewind won’t ship with its latest software update，综合评分 7.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-sponsors-explore",
+      "title": "sponsors/explore",
+      "url": "https://github.com/sponsors/explore",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-15T18:05:45.010582+00:00",
+      "published_dt": "2026-12-15T18:05:45.010582+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-trending-developers",
+      "title": "trending/developers",
+      "url": "https://github.com/trending/developers",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-15T18:05:45.010582+00:00",
+      "published_dt": "2026-12-15T18:05:45.010582+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein. Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram. The model keeps watching while it acts. The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed. So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2, at similar accuracy. A brief history of codex Computer Use: AI Twitter RecapTop Story: OpenAI Skydive launch, real-time voice-driven computer useWhat happenedOn Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature.Teaser and livestream. OpenAI's \"Dive in.\" and Altman's \"got some magic for you today!\" preceded an 11am PT livestream (@gdb, @BorisMPower) tagged \"Use your computer at the speed of thought\". @kimmonismus noted the \"instant computer use\" rumors were confirmed. Official launch post (@OpenAI, ~86.6K engagement): \"You speak. Skydive does.\" You tell it what you want by voice or text and watch it happen \"at lightning speed.\" How to use it (@OpenAI): Update the desktop app and click the new icon bottom-left, next to your profile. It can start acting while you are still talking. You can switch between voice and text at any time. Codex integration (@OpenAIDevs): Skydive also ships in the",
+      "published": "2026-12-15T07:03:53+00:00",
+      "published_dt": "2026-12-15T07:03:53+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "RAG",
+          "agent"
+        ]
+      },
+      "summary_en": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use (Latent Space) highlights a notable AI development with score 6.9.",
+      "summary_zh": "Latent Space 报道：[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube, datasette, sqlite-utils",
+      "published": "2026-12-14T23:52:55+00:00",
+      "published_dt": "2026-12-14T23:52:55+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) (Simon Willison) highlights a notable AI development with score 6.9.",
+      "summary_zh": "Simon Willison 报道：Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1055610",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone's 20th anniversary. With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to … Read the full story at The Verge.",
+      "published": "2026-12-14T18:32:19+00:00",
+      "published_dt": "2026-12-14T18:32:19+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Apple’s iOS 27.3 update expands Siri AI (The Verge AI) highlights a notable AI development with score 6.9.",
+      "summary_zh": "The Verge AI 报道：Apple’s iOS 27.3 update expands Siri AI，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198785",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "published": "2026-12-15T15:11:14+00:00",
+      "published_dt": "2026-12-15T15:11:14+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Nvidia reportedly pauses AI chip shipments to China (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：Nvidia reportedly pauses AI chip shipments to China，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198614",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "published": "2026-12-15T00:46:47+00:00",
+      "published_dt": "2026-12-15T00:46:47+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056001",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to the public in beta. In an interview with The Verg … Read the full story at The Verge.",
+      "published": "2026-12-15T16:30:00+00:00",
+      "published_dt": "2026-12-15T16:30:00+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Microsoft"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Former Microsoft exec Joe Belfiore is back with a new AI app (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：Former Microsoft exec Joe Belfiore is back with a new AI app，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1049455",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing. Few … Read the full story at The Verge.",
+      "published": "2026-12-15T12:00:00+00:00",
+      "published_dt": "2026-12-15T12:00:00+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "In 2026, AI entertainment was still too sloppy for its own good (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：In 2026, AI entertainment was still too sloppy for its own good，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056214",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty. \"It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as well as tools designed to modify their specificat … Read the full story at The Verge.",
+      "published": "2026-12-15T11:30:59+00:00",
+      "published_dt": "2026-12-15T11:30:59+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Fujifilm issues warning as vibe-coded firmware goes viral (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：Fujifilm issues warning as vibe-coded firmware goes viral，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.qbitai.com/?p=517263",
+      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+      "url": "https://www.qbitai.com/2026/12/517263.html",
+      "source": "量子位",
+      "source_type": "rss",
+      "content": "AI动作戏迈入专业影视级",
+      "published": "2026-12-15T01:58:15+00:00",
+      "published_dt": "2026-12-15T01:58:15+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "SOTA"
+        ]
+      },
+      "summary_en": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏 (量子位) highlights a notable AI development with score 6.1.",
+      "summary_zh": "量子位 报道：AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "published": "2026-12-15T08:00:00+00:00",
+      "published_dt": "2026-12-15T08:00:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "How Meesho lets AI clear low-risk pull requests (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：How Meesho lets AI clear low-risk pull requests，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "published": "2026-12-15T06:00:00+00:00",
+      "published_dt": "2026-12-15T06:00:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "AI use is accelerating. So is the gap between companies. (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：AI use is accelerating. So is the gap between companies.，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50899404",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-15T00:41:50+00:00",
+      "published_dt": "2026-12-15T00:41:50+00:00",
+      "hn_score": 851,
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling (Hacker News) highlights a notable AI development with score 6.0.",
+      "summary_zh": "Hacker News 报道：GPT-6.3 Astra is a beast at video creation and 3D modeling，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "published": "2026-12-14T20:00:00+00:00",
+      "published_dt": "2026-12-14T20:00:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198726",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "published": "2026-12-15T12:41:58+00:00",
+      "published_dt": "2026-12-15T12:41:58+00:00",
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Meta"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct (TechCrunch AI) highlights a notable AI development with score 5.8.",
+      "summary_zh": "TechCrunch AI 报道：UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198487",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "published": "2026-12-15T12:00:00+00:00",
+      "published_dt": "2026-12-15T12:00:00+00:00",
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "inference"
+        ]
+      },
+      "summary_en": "Neuralwatt says it can double inference capacity without new power plants — here’s how (TechCrunch AI) highlights a notable AI development with score 5.8.",
+      "summary_zh": "TechCrunch AI 报道：Neuralwatt says it can double inference capacity without new power plants — here’s how，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-14T18:25:33+00:00",
+      "published_dt": "2026-12-14T18:25:33+00:00",
+      "hn_score": 308,
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Wait till AI turns its attention to papers in the humanities and social sciences (Hacker News) highlights a notable AI development with score 5.8.",
+      "summary_zh": "Hacker News 报道：Wait till AI turns its attention to papers in the humanities and social sciences，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T18:00:53+00:00",
+      "published_dt": "2026-12-15T18:00:53+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T15:47:52+00:00",
+      "published_dt": "2026-12-15T15:47:52+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T15:13:08+00:00",
+      "published_dt": "2026-12-15T15:13:08+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Building Robust and Domain-Adapted Tabular Foundation Models (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：Building Robust and Domain-Adapted Tabular Foundation Models，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/diffusersjs",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T00:00:00+00:00",
+      "published_dt": "2026-12-15T00:00:00+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Introducing Diffusers.js: local image, video and music generation in your browser (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：Introducing Diffusers.js: local image, video and music generation in your browser，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/phonon-small",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T00:00:00+00:00",
+      "published_dt": "2026-12-15T00:00:00+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette. Tags: sqlite-utils, annotated-release-notes",
+      "published": "2026-12-14T22:41:58+00:00",
+      "published_dt": "2026-12-14T22:41:58+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "sqlite-utils 4.4 (Simon Willison) highlights a notable AI development with score 5.3.",
+      "summary_zh": "Simon Willison 报道：sqlite-utils 4.4，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198723",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "published": "2026-12-15T12:24:20+00:00",
+      "published_dt": "2026-12-15T12:24:20+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Claude now lets you create widgets on iOS and Android (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Claude now lets you create widgets on iOS and Android，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198446",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "published": "2026-12-14T19:38:11+00:00",
+      "published_dt": "2026-12-14T19:38:11+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "OpenAI’s Skydive offers high-speed voice-controlled computer use (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：OpenAI’s Skydive offers high-speed voice-controlled computer use，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    }
+  ]
+}
