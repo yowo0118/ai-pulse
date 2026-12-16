@@ -1,0 +1,2829 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:54:27",
+  "stats": {
+    "total_items": 46,
+    "high_importance": 6,
+    "medium_importance": 40,
+    "categories_covered": 6
+  },
+  "top_stories": [
+    {
+      "id": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira. Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters 00:0",
+      "published": "2026-12-15T21:51:03+00:00",
+      "published_dt": "2026-12-15T21:51:03+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$60M",
+          "$400M"
+        ],
+        "technologies": [
+          "agent",
+          "benchmark"
+        ]
+      },
+      "summary_en": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://news.crunchbase.com/?p=94529",
+      "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 rounds so far in 2026, per Crunchbase data. With just over two weeks left in the year, that’s 20% below last year’s funding total and roughly a third of the $10.6 billion invested in the peak year of 2021. An outsized share of this year’s agtech investment has gone to a single company. New Zealand-based Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F at a $5.3 billion valuation, more than double its valuation when it raised a $220 million Series E in March. The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Halter makes solar-powered, satellite-connected collars that ranchers can use to virtually fence, track and move their herds from a smartphone. It also offers tools to help ranchers plan grazing and monitor herd health and fertility, along with an AI assistant that uses collar data to make daily recommendations. Halter says thousands of farmers and ranchers in New Zealand, Australia and the Americas use its technology and that it has sold more than 2.5 million collars worldwide. Together, its two funding rounds this year account for about 13% of all venture investment in the agtech sector in 2026. The next three largest rounds in the space this year are $175 million for weather forecasting startup Tomorrow.io, $152 million for vertical farming company Oishii and $140 million for produce financing platform ProducePay, per Crunchbase. Related Crunchbase query: Global Agriculture And Farming Funding Related reading: Sector Snapshot: Agtech Startups Face",
+      "published": "2026-12-15T19:09:00+00:00",
+      "published_dt": "2026-12-15T19:09:00+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$255M",
+          "$3.6 billion",
+          "$10.6 billion",
+          "$255 million",
+          "$5.3 billion",
+          "$220 million",
+          "$175 million",
+          "$152 million",
+          "$140 million",
+          "raised $3.6 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal (Crunchbase News) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Crunchbase News 报道：Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://news.crunchbase.com/?p=94525",
+      "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+      "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "A relatively small crop of U.S. venture-backed IPOs delivered record proceeds in 2026, boosted by historic offerings from SpaceX and Anthropic. But as we near year-end, how are these and other market entrants holding up? Overall, the big names are closing strong. Shares of the first- and second- highest valuation market newcomers of all time — the aforementioned SpaceX and Anthropic — are both up from their initial IPO prices. Aftermarket performance of more traditionally-sized offerings, meanwhile, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns. The headliners Still, the companies that raised most of this year’s IPO proceeds are doing just fine. Anthropic stock looks particularly strong, hitting its all-time high this week. Shares are up about 50% from their post-IPO low last month, setting a recent market capitalization around $1.64 trillion. SpaceX is also no slacker. The provider of rockets and launch services, satellite broadband, social media and AI, was recently valued around $2 trillion. That’s down from its prior highs but still respectively above where it first priced shares in June. Anthropic and SpaceX raised about $180 billion combined in their IPOs, so really they’re most of the market. All other venture-backed U.S. IPOs together raised less than $25 billion, per Crunchbase data. Other sizable deals Besides those two headliners, another 26 venture-backed companies debuted 1 on Nasdaq or the New York Stock Exchange at initial valuations of $1 billion or more, per Crunchbase data. Of those, 10 companies carried out IPOs at initial valuations of $3 billion or more, which we list below: Looking at aftermarket performance, there are a number of laggards on that list. Chip designer Cerebras Systems is one of the standout disappointments, with shares down about two-thirds from the first-day closing price and also well below the offer price. It’s the year’",
+      "published": "2026-12-15T12:00:50+00:00",
+      "published_dt": "2026-12-15T12:00:50+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$180 billion",
+          "$25 billion",
+          "$1 billion",
+          "$3 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results (Crunchbase News) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Crunchbase News 报道：Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3199281",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "published": "2026-12-15T23:35:00+00:00",
+      "published_dt": "2026-12-15T23:35:00+00:00",
+      "score": 9.4,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$200M",
+          "$2.1B"
+        ],
+        "technologies": [
+          "safety"
+        ]
+      },
+      "summary_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation (TechCrunch AI) highlights a notable AI development with score 9.4.",
+      "summary_zh": "TechCrunch AI 报道：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation，综合评分 9.4，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198486",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "published": "2026-12-15T14:00:00+00:00",
+      "published_dt": "2026-12-15T14:00:00+00:00",
+      "score": 8.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "创业公司",
+      "entities": {
+        "companies": [
+          "Y Combinator"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$15M",
+          "$7.5 million"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Freebuff raises $15M as it bets ads can pay for free AI tools (TechCrunch AI) highlights a notable AI development with score 8.9.",
+      "summary_zh": "TechCrunch AI 报道：Freebuff raises $15M as it bets ads can pay for free AI tools，综合评分 8.9，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    }
+  ],
+  "categories": {
+    "技术突破": {
+      "name_en": "Technical Breakthroughs",
+      "emoji": "🔬",
+      "count": 4,
+      "items": [
+        {
+          "id": "urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
+          "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents. Nearly 9,000 teams signed up for the Shredder Challenge. They got scans of over 10,000 pieces. It took 33 days for one team to solve all five puzzles. The winning team was, wonderfully, All Your Shreds Are Belong to U.S. Their software proposed matches and humans verified them. Writing the code and putting the pieces together took nearly 600 person-hours. Fifteen years later, Thijs Simonian tried the same trick on GPT-6.3 Astra. He fed a W-9, a sample Social Security card, an invoice and a photo of his dog Albert through a P-4 cross-cut shredder. He says Astra put all four back together from an overhead scan in 20 minutes, without knowing what he’d shredded or how many pages to look for. View post on X ↗ This ties in to a longer history in computer vision and algorithms: The computer science history There's also a remarkably direct lineage through computer vision research. Year Milestone What changed 1766John Spilsbury's dissected maps Geography education popularizes the jigsaw puzzle. 1964Freeman & Garder Computer solves a uniformly gray jigsaw using geometry alone. 1965Michael Levison's The Siting of Fragments Early computational reconstruction of fragmented ancient manuscripts. 2010MIT's probabilistic jigsaw solver Reconstruct images from shuffled square patches using visual compatibility and probabilistic inference. 2011DARPA Shredder Challenge Human-assisted computer vision reconstructs more than 10,000 fragments. 2011–12Instagram's Unshredder challenge Instagram turns image reconstruction into an engineering recruitment puzzle. 2013Genetic algorithm jigsaw solver Researchers demonstrate reconstruction of a 22,834-piece image puzzle. 2016Noroozi & Favaro Solving jigsaws becomes a way to teach neural networks visual representations without human labels. 2020Self-supervised deep reconstruction Over 90% adjacency accuracy on 100 mixed strip-",
+          "published": "2026-12-16T05:10:37+00:00",
+          "published_dt": "2026-12-16T05:10:37+00:00",
+          "score": 6.4,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "RAG",
+              "inference"
+            ]
+          },
+          "summary_en": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds (Latent Space) highlights a notable AI development with score 6.4.",
+          "summary_zh": "Latent Space 报道：[AINews] GPT-6.3 Unshreds Paper and Shreds Minds，综合评分 6.4，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056950",
+          "title": "The New York Times reaches AI licensing deal with Google",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies' AI models produce \"verbatim\" copies of the NYT's work. In October, Google announced that its News AI pilot pr … Read the full story at The Verge.",
+          "published": "2026-12-15T21:09:49+00:00",
+          "published_dt": "2026-12-15T21:09:49+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Google",
+              "Microsoft",
+              "Amazon",
+              "Perplexity"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "The New York Times reaches AI licensing deal with Google (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：The New York Times reaches AI licensing deal with Google，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198487",
+          "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+          "published": "2026-12-15T12:00:00+00:00",
+          "published_dt": "2026-12-15T12:00:00+00:00",
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "inference"
+            ]
+          },
+          "summary_en": "Neuralwatt says it can double inference capacity without new power plants — here’s how (TechCrunch AI) highlights a notable AI development with score 5.8.",
+          "summary_zh": "TechCrunch AI 报道：Neuralwatt says it can double inference capacity without new power plants — here’s how，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056752",
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an A … Read the full story at The Verge.",
+          "published": "2026-12-15T19:00:00+00:00",
+          "published_dt": "2026-12-15T19:00:00+00:00",
+          "score": 5.6,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent",
+              "safety"
+            ]
+          },
+          "summary_en": "AI is getting smarter — and better at hiding what it’s up to (The Verge AI) highlights a notable AI development with score 5.6.",
+          "summary_zh": "The Verge AI 报道：AI is getting smarter — and better at hiding what it’s up to，综合评分 5.6，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "投融资": {
+      "name_en": "Funding & Investment",
+      "emoji": "💰",
+      "count": 9,
+      "items": [
+        {
+          "id": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
+          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "url": "https://latent.space/p/harbor/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira. Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters 00:0",
+          "published": "2026-12-15T21:51:03+00:00",
+          "published_dt": "2026-12-15T21:51:03+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [
+              "$60M",
+              "$400M"
+            ],
+            "technologies": [
+              "agent",
+              "benchmark"
+            ]
+          },
+          "summary_en": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest (Latent Space) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Latent Space 报道：How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://news.crunchbase.com/?p=94529",
+          "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+          "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "source": "Crunchbase News",
+          "source_type": "rss",
+          "content": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 rounds so far in 2026, per Crunchbase data. With just over two weeks left in the year, that’s 20% below last year’s funding total and roughly a third of the $10.6 billion invested in the peak year of 2021. An outsized share of this year’s agtech investment has gone to a single company. New Zealand-based Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F at a $5.3 billion valuation, more than double its valuation when it raised a $220 million Series E in March. The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Halter makes solar-powered, satellite-connected collars that ranchers can use to virtually fence, track and move their herds from a smartphone. It also offers tools to help ranchers plan grazing and monitor herd health and fertility, along with an AI assistant that uses collar data to make daily recommendations. Halter says thousands of farmers and ranchers in New Zealand, Australia and the Americas use its technology and that it has sold more than 2.5 million collars worldwide. Together, its two funding rounds this year account for about 13% of all venture investment in the agtech sector in 2026. The next three largest rounds in the space this year are $175 million for weather forecasting startup Tomorrow.io, $152 million for vertical farming company Oishii and $140 million for produce financing platform ProducePay, per Crunchbase. Related Crunchbase query: Global Agriculture And Farming Funding Related reading: Sector Snapshot: Agtech Startups Face",
+          "published": "2026-12-15T19:09:00+00:00",
+          "published_dt": "2026-12-15T19:09:00+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [
+              "$255M",
+              "$3.6 billion",
+              "$10.6 billion",
+              "$255 million",
+              "$5.3 billion",
+              "$220 million",
+              "$175 million",
+              "$152 million",
+              "$140 million",
+              "raised $3.6 billion"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal (Crunchbase News) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Crunchbase News 报道：Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://news.crunchbase.com/?p=94525",
+          "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+          "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+          "source": "Crunchbase News",
+          "source_type": "rss",
+          "content": "A relatively small crop of U.S. venture-backed IPOs delivered record proceeds in 2026, boosted by historic offerings from SpaceX and Anthropic. But as we near year-end, how are these and other market entrants holding up? Overall, the big names are closing strong. Shares of the first- and second- highest valuation market newcomers of all time — the aforementioned SpaceX and Anthropic — are both up from their initial IPO prices. Aftermarket performance of more traditionally-sized offerings, meanwhile, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns. The headliners Still, the companies that raised most of this year’s IPO proceeds are doing just fine. Anthropic stock looks particularly strong, hitting its all-time high this week. Shares are up about 50% from their post-IPO low last month, setting a recent market capitalization around $1.64 trillion. SpaceX is also no slacker. The provider of rockets and launch services, satellite broadband, social media and AI, was recently valued around $2 trillion. That’s down from its prior highs but still respectively above where it first priced shares in June. Anthropic and SpaceX raised about $180 billion combined in their IPOs, so really they’re most of the market. All other venture-backed U.S. IPOs together raised less than $25 billion, per Crunchbase data. Other sizable deals Besides those two headliners, another 26 venture-backed companies debuted 1 on Nasdaq or the New York Stock Exchange at initial valuations of $1 billion or more, per Crunchbase data. Of those, 10 companies carried out IPOs at initial valuations of $3 billion or more, which we list below: Looking at aftermarket performance, there are a number of laggards on that list. Chip designer Cerebras Systems is one of the standout disappointments, with shares down about two-thirds from the first-day closing price and also well below the offer price. It’s the year’",
+          "published": "2026-12-15T12:00:50+00:00",
+          "published_dt": "2026-12-15T12:00:50+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$180 billion",
+              "$25 billion",
+              "$1 billion",
+              "$3 billion"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results (Crunchbase News) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Crunchbase News 报道：Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199281",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "published": "2026-12-15T23:35:00+00:00",
+          "published_dt": "2026-12-15T23:35:00+00:00",
+          "score": 9.4,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$200M",
+              "$2.1B"
+            ],
+            "technologies": [
+              "safety"
+            ]
+          },
+          "summary_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation (TechCrunch AI) highlights a notable AI development with score 9.4.",
+          "summary_zh": "TechCrunch AI 报道：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation，综合评分 9.4，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056516",
+          "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed … Read the full story at The Verge.",
+          "published": "2026-12-15T16:46:04+00:00",
+          "published_dt": "2026-12-15T16:46:04+00:00",
+          "score": 7.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [
+              "$13 million",
+              "$5 million"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping (The Verge AI) highlights a notable AI development with score 7.9.",
+          "summary_zh": "The Verge AI 报道：Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping，综合评分 7.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1049455",
+          "title": "In 2026, AI entertainment was still too sloppy for its own good",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing. Few … Read the full story at The Verge.",
+          "published": "2026-12-15T12:00:00+00:00",
+          "published_dt": "2026-12-15T12:00:00+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "In 2026, AI entertainment was still too sloppy for its own good (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：In 2026, AI entertainment was still too sloppy for its own good，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199338",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "published": "2026-12-15T23:48:41+00:00",
+          "published_dt": "2026-12-15T23:48:41+00:00",
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks (TechCrunch AI) highlights a notable AI development with score 5.8.",
+          "summary_zh": "TechCrunch AI 报道：Allstate finally admits massive tech outage was caused by AI-driven cyberattacks，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50911482",
+          "title": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+          "published": "2026-12-15T22:07:20+00:00",
+          "published_dt": "2026-12-15T22:07:20+00:00",
+          "hn_score": 441,
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Gemini Decision 2 (Hacker News) highlights a notable AI development with score 5.8.",
+          "summary_zh": "Hacker News 报道：Gemini Decision 2，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198726",
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+          "published": "2026-12-15T12:41:58+00:00",
+          "published_dt": "2026-12-15T12:41:58+00:00",
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "Meta"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct (TechCrunch AI) highlights a notable AI development with score 5.8.",
+          "summary_zh": "TechCrunch AI 报道：UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "创业公司": {
+      "name_en": "AI Startups",
+      "emoji": "🚀",
+      "count": 2,
+      "items": [
+        {
+          "id": "https://techcrunch.com/?p=3198486",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "published": "2026-12-15T14:00:00+00:00",
+          "published_dt": "2026-12-15T14:00:00+00:00",
+          "score": 8.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "创业公司",
+          "entities": {
+            "companies": [
+              "Y Combinator"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$15M",
+              "$7.5 million"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Freebuff raises $15M as it bets ads can pay for free AI tools (TechCrunch AI) highlights a notable AI development with score 8.9.",
+          "summary_zh": "TechCrunch AI 报道：Freebuff raises $15M as it bets ads can pay for free AI tools，综合评分 8.9，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198325",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Muse app will be available only on iOS in India at launch",
+          "published": "2026-12-16T03:42:00+00:00",
+          "published_dt": "2026-12-16T03:42:00+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "创业公司",
+          "entities": {
+            "companies": [
+              "Meta"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Meta brings Muse to India after forcing Instinct off WhatsApp (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：Meta brings Muse to India after forcing Instinct off WhatsApp，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "产品发布": {
+      "name_en": "Product Launches",
+      "emoji": "📦",
+      "count": 10,
+      "items": [
+        {
+          "id": "https://www.theverge.com/?p=1057060",
+          "title": "Gemini’s computer use is now free on Mac",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\" The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor … Read the full story at The Verge.",
+          "published": "2026-12-15T21:45:14+00:00",
+          "published_dt": "2026-12-15T21:45:14+00:00",
+          "score": 7.7,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "Google"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Gemini’s computer use is now free on Mac (The Verge AI) highlights a notable AI development with score 7.7.",
+          "summary_zh": "The Verge AI 报道：Gemini’s computer use is now free on Mac，综合评分 7.7，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056406",
+          "title": "Public’s new trading platform is built around AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil … Read the full story at The Verge.",
+          "published": "2026-12-15T16:03:16+00:00",
+          "published_dt": "2026-12-15T16:03:16+00:00",
+          "score": 7.7,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "RAG"
+            ]
+          },
+          "summary_en": "Public’s new trading platform is built around AI (The Verge AI) highlights a notable AI development with score 7.7.",
+          "summary_zh": "The Verge AI 报道：Public’s new trading platform is built around AI，综合评分 7.7，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199070",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "published": "2026-12-15T21:34:10+00:00",
+          "published_dt": "2026-12-15T21:34:10+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "NVIDIA"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Nvidia is latest to challenge Jev with its first open weight decision model (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：Nvidia is latest to challenge Jev with its first open weight decision model，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198785",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "published": "2026-12-15T15:11:14+00:00",
+          "published_dt": "2026-12-15T15:11:14+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "NVIDIA"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Nvidia reportedly pauses AI chip shipments to China (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：Nvidia reportedly pauses AI chip shipments to China，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/16/datasette/",
+          "title": "datasette 1.0a49",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible \"edit\" button or not. Datasette core now marks permission checks as \"used\" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request. Tags: datasette, annotated-release-notes",
+          "published": "2026-12-16T05:30:37+00:00",
+          "published_dt": "2026-12-16T05:30:37+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "datasette 1.0a49 (Simon Willison) highlights a notable AI development with score 6.1.",
+          "summary_zh": "Simon Willison 报道：datasette 1.0a49，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+          "title": "datasette-secrets 0.3a1",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+          "published": "2026-12-15T22:27:05+00:00",
+          "published_dt": "2026-12-15T22:27:05+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "datasette-secrets 0.3a1 (Simon Willison) highlights a notable AI development with score 6.1.",
+          "summary_zh": "Simon Willison 报道：datasette-secrets 0.3a1，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056824",
+          "title": "Muse AI now has a Windows app",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.) This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports. You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta, with the company saying in October that more … Read the full story at The Verge.",
+          "published": "2026-12-15T18:46:25+00:00",
+          "published_dt": "2026-12-15T18:46:25+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "Meta",
+              "Microsoft"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "Muse AI now has a Windows app (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：Muse AI now has a Windows app，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056001",
+          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to the public in beta. In an interview with The Verg … Read the full story at The Verge.",
+          "published": "2026-12-15T16:30:00+00:00",
+          "published_dt": "2026-12-15T16:30:00+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Microsoft"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Former Microsoft exec Joe Belfiore is back with a new AI app (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：Former Microsoft exec Joe Belfiore is back with a new AI app，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1056214",
+          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+          "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty. \"It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as well as tools designed to modify their specificat … Read the full story at The Verge.",
+          "published": "2026-12-15T11:30:59+00:00",
+          "published_dt": "2026-12-15T11:30:59+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Fujifilm issues warning as vibe-coded firmware goes viral (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：Fujifilm issues warning as vibe-coded firmware goes viral，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January. I've been looking for ways to add sandboxed code execution to Datasette Agent, to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content. Tags: sandboxing, datasette, fly, datasette-agent",
+          "published": "2026-12-15T23:54:07+00:00",
+          "published_dt": "2026-12-15T23:54:07+00:00",
+          "score": 5.3,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) (Simon Willison) highlights a notable AI development with score 5.3.",
+          "summary_zh": "Simon Willison 报道：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)，综合评分 5.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "行业动态": {
+      "name_en": "Industry Trends",
+      "emoji": "📊",
+      "count": 10,
+      "items": [
+        {
+          "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "published": "2026-12-16T00:00:00+00:00",
+          "published_dt": "2026-12-16T00:00:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "How Deutsche Telekom turns conversation into connection (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：How Deutsche Telekom turns conversation into connection，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://openai.com/index/dynamic-weird-machine-programming",
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "published": "2026-12-15T18:00:00+00:00",
+          "published_dt": "2026-12-15T18:00:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Dynamic Weird Machine Programming (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：Dynamic Weird Machine Programming，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://openai.com/index/the-judgement-bubble",
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "published": "2026-12-15T18:00:00+00:00",
+          "published_dt": "2026-12-15T18:00:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "The judgement bubble (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：The judgement bubble，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T18:00:53+00:00",
+          "published_dt": "2026-12-15T18:00:53+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "NVIDIA"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T15:47:52+00:00",
+          "published_dt": "2026-12-15T15:47:52+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-15T15:13:08+00:00",
+          "published_dt": "2026-12-15T15:13:08+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Building Robust and Domain-Adapted Tabular Foundation Models (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：Building Robust and Domain-Adapted Tabular Foundation Models，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50914441",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-16T03:26:39+00:00",
+          "published_dt": "2026-12-16T03:26:39+00:00",
+          "hn_score": 240,
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "AI attack tools are making margin calls on tech debt (Hacker News) highlights a notable AI development with score 5.0.",
+          "summary_zh": "Hacker News 报道：AI attack tools are making margin calls on tech debt，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50911359",
+          "title": "AI was cheap until we couldn't work without it",
+          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-15T21:57:34+00:00",
+          "published_dt": "2026-12-15T21:57:34+00:00",
+          "hn_score": 255,
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "AI was cheap until we couldn't work without it (Hacker News) highlights a notable AI development with score 5.0.",
+          "summary_zh": "Hacker News 报道：AI was cheap until we couldn't work without it，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199191",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+          "published": "2026-12-15T20:49:47+00:00",
+          "published_dt": "2026-12-15T20:49:47+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "A new kind of cyberattack is targeting coding agents (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：A new kind of cyberattack is targeting coding agents，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3197985",
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+          "published": "2026-12-15T20:28:45+00:00",
+          "published_dt": "2026-12-15T20:28:45+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Will a cuter robot get physical AI into homes faster? (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：Will a cuter robot get physical AI into homes faster?，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "开源生态": {
+      "name_en": "Open Source",
+      "emoji": "🌐",
+      "count": 4,
+      "items": [
+        {
+          "id": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+          "title": "Can you trust Hugging Face downloads as a metric of success?",
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+          "source": "Interconnects (Nathan Lambert)",
+          "source_type": "rss",
+          "content": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends:An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.A large surge in adoption of local models, e.g. GGML Universal File (GGUF)1 — the most popular format for local models.This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM).ShareTo start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs:Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.Every HTTP request to these files, including GET and HEAD, will be counted as a do",
+          "published": "2026-12-15T12:02:51+00:00",
+          "published_dt": "2026-12-15T12:02:51+00:00",
+          "score": 8.5,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [
+              "Hugging Face"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "Can you trust Hugging Face downloads as a metric of success? (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+          "summary_zh": "Interconnects (Nathan Lambert) 报道：Can you trust Hugging Face downloads as a metric of success?，综合评分 8.5，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "github-sponsors-explore",
+          "title": "sponsors/explore",
+          "url": "https://github.com/sponsors/explore",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-16T10:54:24.706012+00:00",
+          "published_dt": "2026-12-16T10:54:24.706012+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "github-trending-developers",
+          "title": "trending/developers",
+          "url": "https://github.com/trending/developers",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-16T10:54:24.706012+00:00",
+          "published_dt": "2026-12-16T10:54:24.706012+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50914988",
+          "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+          "url": "https://sparkyniner.github.io/undertone/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone",
+          "published": "2026-12-16T04:43:43+00:00",
+          "published_dt": "2026-12-16T04:43:43+00:00",
+          "hn_score": 60,
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound (Hacker News) highlights a notable AI development with score 6.1.",
+          "summary_zh": "Hacker News 报道：Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    }
+  },
+  "all_items": [
+    {
+      "id": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction. If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through. Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion. In this episode From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench How to run hundreds of isolated trials in parallel What changes when the user in your eval is another model? A live walkthrough of a math task in Harbor Hub How to catch an agent reward hacking the reward hacking check Turning “this sucks” into a rubric the next agent can use Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task How to stop an expensive eval early when a model is losing What $400M a week in token spend measures and when to start post-training Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira. Disclosure — swyx is an angel investor in Manifest. Show notes Alex Shaw (@alexgshaw) Manifest and Harbor Hub launch Xiangning Lin’s NeurIPS takeaways Harbor documentation Harbor Hub Our earlier Terminal-Bench episode Chapters 00:0",
+      "published": "2026-12-15T21:51:03+00:00",
+      "published_dt": "2026-12-15T21:51:03+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$60M",
+          "$400M"
+        ],
+        "technologies": [
+          "agent",
+          "benchmark"
+        ]
+      },
+      "summary_en": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://news.crunchbase.com/?p=94529",
+      "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, startups related to agriculture and farming have raised $3.6 billion across 604 rounds so far in 2026, per Crunchbase data. With just over two weeks left in the year, that’s 20% below last year’s funding total and roughly a third of the $10.6 billion invested in the peak year of 2021. An outsized share of this year’s agtech investment has gone to a single company. New Zealand-based Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F at a $5.3 billion valuation, more than double its valuation when it raised a $220 million Series E in March. The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures. Halter makes solar-powered, satellite-connected collars that ranchers can use to virtually fence, track and move their herds from a smartphone. It also offers tools to help ranchers plan grazing and monitor herd health and fertility, along with an AI assistant that uses collar data to make daily recommendations. Halter says thousands of farmers and ranchers in New Zealand, Australia and the Americas use its technology and that it has sold more than 2.5 million collars worldwide. Together, its two funding rounds this year account for about 13% of all venture investment in the agtech sector in 2026. The next three largest rounds in the space this year are $175 million for weather forecasting startup Tomorrow.io, $152 million for vertical farming company Oishii and $140 million for produce financing platform ProducePay, per Crunchbase. Related Crunchbase query: Global Agriculture And Farming Funding Related reading: Sector Snapshot: Agtech Startups Face",
+      "published": "2026-12-15T19:09:00+00:00",
+      "published_dt": "2026-12-15T19:09:00+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$255M",
+          "$3.6 billion",
+          "$10.6 billion",
+          "$255 million",
+          "$5.3 billion",
+          "$220 million",
+          "$175 million",
+          "$152 million",
+          "$140 million",
+          "raised $3.6 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal (Crunchbase News) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Crunchbase News 报道：Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://news.crunchbase.com/?p=94525",
+      "title": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+      "url": "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "A relatively small crop of U.S. venture-backed IPOs delivered record proceeds in 2026, boosted by historic offerings from SpaceX and Anthropic. But as we near year-end, how are these and other market entrants holding up? Overall, the big names are closing strong. Shares of the first- and second- highest valuation market newcomers of all time — the aforementioned SpaceX and Anthropic — are both up from their initial IPO prices. Aftermarket performance of more traditionally-sized offerings, meanwhile, is more of a mixed bag. We saw a few stellar performers among this year’s startup IPOs, but several of the larger offerings posted disappointing returns. The headliners Still, the companies that raised most of this year’s IPO proceeds are doing just fine. Anthropic stock looks particularly strong, hitting its all-time high this week. Shares are up about 50% from their post-IPO low last month, setting a recent market capitalization around $1.64 trillion. SpaceX is also no slacker. The provider of rockets and launch services, satellite broadband, social media and AI, was recently valued around $2 trillion. That’s down from its prior highs but still respectively above where it first priced shares in June. Anthropic and SpaceX raised about $180 billion combined in their IPOs, so really they’re most of the market. All other venture-backed U.S. IPOs together raised less than $25 billion, per Crunchbase data. Other sizable deals Besides those two headliners, another 26 venture-backed companies debuted 1 on Nasdaq or the New York Stock Exchange at initial valuations of $1 billion or more, per Crunchbase data. Of those, 10 companies carried out IPOs at initial valuations of $3 billion or more, which we list below: Looking at aftermarket performance, there are a number of laggards on that list. Chip designer Cerebras Systems is one of the standout disappointments, with shares down about two-thirds from the first-day closing price and also well below the offer price. It’s the year’",
+      "published": "2026-12-15T12:00:50+00:00",
+      "published_dt": "2026-12-15T12:00:50+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$180 billion",
+          "$25 billion",
+          "$1 billion",
+          "$3 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results (Crunchbase News) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Crunchbase News 报道：Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3199281",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "published": "2026-12-15T23:35:00+00:00",
+      "published_dt": "2026-12-15T23:35:00+00:00",
+      "score": 9.4,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$200M",
+          "$2.1B"
+        ],
+        "technologies": [
+          "safety"
+        ]
+      },
+      "summary_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation (TechCrunch AI) highlights a notable AI development with score 9.4.",
+      "summary_zh": "TechCrunch AI 报道：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation，综合评分 9.4，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198486",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "published": "2026-12-15T14:00:00+00:00",
+      "published_dt": "2026-12-15T14:00:00+00:00",
+      "score": 8.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "创业公司",
+      "entities": {
+        "companies": [
+          "Y Combinator"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$15M",
+          "$7.5 million"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Freebuff raises $15M as it bets ads can pay for free AI tools (TechCrunch AI) highlights a notable AI development with score 8.9.",
+      "summary_zh": "TechCrunch AI 报道：Freebuff raises $15M as it bets ads can pay for free AI tools，综合评分 8.9，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": "Interconnects (Nathan Lambert)",
+      "source_type": "rss",
+      "content": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we’ve been seeing two clear (new) trends:An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.A large surge in adoption of local models, e.g. GGML Universal File (GGUF)1 — the most popular format for local models.This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM).ShareTo start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs:Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.Every HTTP request to these files, including GET and HEAD, will be counted as a do",
+      "published": "2026-12-15T12:02:51+00:00",
+      "published_dt": "2026-12-15T12:02:51+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [
+          "Hugging Face"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "Can you trust Hugging Face downloads as a metric of success? (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+      "summary_zh": "Interconnects (Nathan Lambert) 报道：Can you trust Hugging Face downloads as a metric of success?，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056516",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the same time, costly bot and scraper traffic is straining our infrastructure. This has had a significant impact on the Foundation's budgeting - investment in the technology behind Wikipedia, including the staff needed … Read the full story at The Verge.",
+      "published": "2026-12-15T16:46:04+00:00",
+      "published_dt": "2026-12-15T16:46:04+00:00",
+      "score": 7.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$13 million",
+          "$5 million"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping (The Verge AI) highlights a notable AI development with score 7.9.",
+      "summary_zh": "The Verge AI 报道：Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping，综合评分 7.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1057060",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\" The feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it's available in English on personal Google accounts for users over 18 in the US, India, Japan, and Kor … Read the full story at The Verge.",
+      "published": "2026-12-15T21:45:14+00:00",
+      "published_dt": "2026-12-15T21:45:14+00:00",
+      "score": 7.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Google"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Gemini’s computer use is now free on Mac (The Verge AI) highlights a notable AI development with score 7.7.",
+      "summary_zh": "The Verge AI 报道：Gemini’s computer use is now free on Mac，综合评分 7.7，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056406",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully customizable trading dashboard. The update comes as digital trading platforms make a push for AI trading tools, with Public giving traders the abil … Read the full story at The Verge.",
+      "published": "2026-12-15T16:03:16+00:00",
+      "published_dt": "2026-12-15T16:03:16+00:00",
+      "score": 7.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "RAG"
+        ]
+      },
+      "summary_en": "Public’s new trading platform is built around AI (The Verge AI) highlights a notable AI development with score 7.7.",
+      "summary_zh": "The Verge AI 报道：Public’s new trading platform is built around AI，综合评分 7.7，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-sponsors-explore",
+      "title": "sponsors/explore",
+      "url": "https://github.com/sponsors/explore",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-16T10:54:24.706012+00:00",
+      "published_dt": "2026-12-16T10:54:24.706012+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-trending-developers",
+      "title": "trending/developers",
+      "url": "https://github.com/trending/developers",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-16T10:54:24.706012+00:00",
+      "published_dt": "2026-12-16T10:54:24.706012+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents. Nearly 9,000 teams signed up for the Shredder Challenge. They got scans of over 10,000 pieces. It took 33 days for one team to solve all five puzzles. The winning team was, wonderfully, All Your Shreds Are Belong to U.S. Their software proposed matches and humans verified them. Writing the code and putting the pieces together took nearly 600 person-hours. Fifteen years later, Thijs Simonian tried the same trick on GPT-6.3 Astra. He fed a W-9, a sample Social Security card, an invoice and a photo of his dog Albert through a P-4 cross-cut shredder. He says Astra put all four back together from an overhead scan in 20 minutes, without knowing what he’d shredded or how many pages to look for. View post on X ↗ This ties in to a longer history in computer vision and algorithms: The computer science history There's also a remarkably direct lineage through computer vision research. Year Milestone What changed 1766John Spilsbury's dissected maps Geography education popularizes the jigsaw puzzle. 1964Freeman & Garder Computer solves a uniformly gray jigsaw using geometry alone. 1965Michael Levison's The Siting of Fragments Early computational reconstruction of fragmented ancient manuscripts. 2010MIT's probabilistic jigsaw solver Reconstruct images from shuffled square patches using visual compatibility and probabilistic inference. 2011DARPA Shredder Challenge Human-assisted computer vision reconstructs more than 10,000 fragments. 2011–12Instagram's Unshredder challenge Instagram turns image reconstruction into an engineering recruitment puzzle. 2013Genetic algorithm jigsaw solver Researchers demonstrate reconstruction of a 22,834-piece image puzzle. 2016Noroozi & Favaro Solving jigsaws becomes a way to teach neural networks visual representations without human labels. 2020Self-supervised deep reconstruction Over 90% adjacency accuracy on 100 mixed strip-",
+      "published": "2026-12-16T05:10:37+00:00",
+      "published_dt": "2026-12-16T05:10:37+00:00",
+      "score": 6.4,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "RAG",
+          "inference"
+        ]
+      },
+      "summary_en": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds (Latent Space) highlights a notable AI development with score 6.4.",
+      "summary_zh": "Latent Space 报道：[AINews] GPT-6.3 Unshreds Paper and Shreds Minds，综合评分 6.4，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198325",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Muse app will be available only on iOS in India at launch",
+      "published": "2026-12-16T03:42:00+00:00",
+      "published_dt": "2026-12-16T03:42:00+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "创业公司",
+      "entities": {
+        "companies": [
+          "Meta"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Meta brings Muse to India after forcing Instinct off WhatsApp (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：Meta brings Muse to India after forcing Instinct off WhatsApp，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3199070",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "published": "2026-12-15T21:34:10+00:00",
+      "published_dt": "2026-12-15T21:34:10+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Nvidia is latest to challenge Jev with its first open weight decision model (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：Nvidia is latest to challenge Jev with its first open weight decision model，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198785",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "published": "2026-12-15T15:11:14+00:00",
+      "published_dt": "2026-12-15T15:11:14+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Nvidia reportedly pauses AI chip shipments to China (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：Nvidia reportedly pauses AI chip shipments to China，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible \"edit\" button or not. Datasette core now marks permission checks as \"used\" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request. Tags: datasette, annotated-release-notes",
+      "published": "2026-12-16T05:30:37+00:00",
+      "published_dt": "2026-12-16T05:30:37+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "datasette 1.0a49 (Simon Willison) highlights a notable AI development with score 6.1.",
+      "summary_zh": "Simon Willison 报道：datasette 1.0a49，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50914988",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone",
+      "published": "2026-12-16T04:43:43+00:00",
+      "published_dt": "2026-12-16T04:43:43+00:00",
+      "hn_score": 60,
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound (Hacker News) highlights a notable AI development with score 6.1.",
+      "summary_zh": "Hacker News 报道：Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "published": "2026-12-15T22:27:05+00:00",
+      "published_dt": "2026-12-15T22:27:05+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "datasette-secrets 0.3a1 (Simon Willison) highlights a notable AI development with score 6.1.",
+      "summary_zh": "Simon Willison 报道：datasette-secrets 0.3a1，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056950",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies' AI models produce \"verbatim\" copies of the NYT's work. In October, Google announced that its News AI pilot pr … Read the full story at The Verge.",
+      "published": "2026-12-15T21:09:49+00:00",
+      "published_dt": "2026-12-15T21:09:49+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Perplexity"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "The New York Times reaches AI licensing deal with Google (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：The New York Times reaches AI licensing deal with Google，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056824",
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.) This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports. You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta, with the company saying in October that more … Read the full story at The Verge.",
+      "published": "2026-12-15T18:46:25+00:00",
+      "published_dt": "2026-12-15T18:46:25+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Meta",
+          "Microsoft"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "Muse AI now has a Windows app (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：Muse AI now has a Windows app，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056001",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to the public in beta. In an interview with The Verg … Read the full story at The Verge.",
+      "published": "2026-12-15T16:30:00+00:00",
+      "published_dt": "2026-12-15T16:30:00+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Microsoft"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Former Microsoft exec Joe Belfiore is back with a new AI app (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：Former Microsoft exec Joe Belfiore is back with a new AI app，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1049455",
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While none of them are likely to make waves during this year's awards season, they each feel like a sign of how the entertainment industry is changing. Few … Read the full story at The Verge.",
+      "published": "2026-12-15T12:00:00+00:00",
+      "published_dt": "2026-12-15T12:00:00+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "In 2026, AI entertainment was still too sloppy for its own good (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：In 2026, AI entertainment was still too sloppy for its own good，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056214",
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty. \"It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other internet sources, modified versions of the built-in software (firmware) of Fujifilm digital cameras, as well as tools designed to modify their specificat … Read the full story at The Verge.",
+      "published": "2026-12-15T11:30:59+00:00",
+      "published_dt": "2026-12-15T11:30:59+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Fujifilm issues warning as vibe-coded firmware goes viral (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：Fujifilm issues warning as vibe-coded firmware goes viral，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published": "2026-12-16T00:00:00+00:00",
+      "published_dt": "2026-12-16T00:00:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "How Deutsche Telekom turns conversation into connection (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：How Deutsche Telekom turns conversation into connection，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published": "2026-12-15T18:00:00+00:00",
+      "published_dt": "2026-12-15T18:00:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Dynamic Weird Machine Programming (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：Dynamic Weird Machine Programming，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published": "2026-12-15T18:00:00+00:00",
+      "published_dt": "2026-12-15T18:00:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "The judgement bubble (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：The judgement bubble，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3199338",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "published": "2026-12-15T23:48:41+00:00",
+      "published_dt": "2026-12-15T23:48:41+00:00",
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks (TechCrunch AI) highlights a notable AI development with score 5.8.",
+      "summary_zh": "TechCrunch AI 报道：Allstate finally admits massive tech outage was caused by AI-driven cyberattacks，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50911482",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+      "published": "2026-12-15T22:07:20+00:00",
+      "published_dt": "2026-12-15T22:07:20+00:00",
+      "hn_score": 441,
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Gemini Decision 2 (Hacker News) highlights a notable AI development with score 5.8.",
+      "summary_zh": "Hacker News 报道：Gemini Decision 2，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198726",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "published": "2026-12-15T12:41:58+00:00",
+      "published_dt": "2026-12-15T12:41:58+00:00",
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Meta"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct (TechCrunch AI) highlights a notable AI development with score 5.8.",
+      "summary_zh": "TechCrunch AI 报道：UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198487",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "published": "2026-12-15T12:00:00+00:00",
+      "published_dt": "2026-12-15T12:00:00+00:00",
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "inference"
+        ]
+      },
+      "summary_en": "Neuralwatt says it can double inference capacity without new power plants — here’s how (TechCrunch AI) highlights a notable AI development with score 5.8.",
+      "summary_zh": "TechCrunch AI 报道：Neuralwatt says it can double inference capacity without new power plants — here’s how，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1056752",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an A … Read the full story at The Verge.",
+      "published": "2026-12-15T19:00:00+00:00",
+      "published_dt": "2026-12-15T19:00:00+00:00",
+      "score": 5.6,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent",
+          "safety"
+        ]
+      },
+      "summary_en": "AI is getting smarter — and better at hiding what it’s up to (The Verge AI) highlights a notable AI development with score 5.6.",
+      "summary_zh": "The Verge AI 报道：AI is getting smarter — and better at hiding what it’s up to，综合评分 5.6，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T18:00:53+00:00",
+      "published_dt": "2026-12-15T18:00:53+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T15:47:52+00:00",
+      "published_dt": "2026-12-15T15:47:52+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-15T15:13:08+00:00",
+      "published_dt": "2026-12-15T15:13:08+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Building Robust and Domain-Adapted Tabular Foundation Models (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：Building Robust and Domain-Adapted Tabular Foundation Models，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January. I've been looking for ways to add sandboxed code execution to Datasette Agent, to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content. Tags: sandboxing, datasette, fly, datasette-agent",
+      "published": "2026-12-15T23:54:07+00:00",
+      "published_dt": "2026-12-15T23:54:07+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) (Simon Willison) highlights a notable AI development with score 5.3.",
+      "summary_zh": "Simon Willison 报道：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details. Tags: datasette-agent, datasette, fly, sandboxing",
+      "published": "2026-12-15T22:58:14+00:00",
+      "published_dt": "2026-12-15T22:58:14+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "datasette-agent-sandbox-sprites 0.1a0 (Simon Willison) highlights a notable AI development with score 5.3.",
+      "summary_zh": "Simon Willison 报道：datasette-agent-sandbox-sprites 0.1a0，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites. Tags: datasette-agent, sandboxing, datasette",
+      "published": "2026-12-15T22:50:58+00:00",
+      "published_dt": "2026-12-15T22:50:58+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "datasette-agent-sandbox 0.1a0 (Simon Willison) highlights a notable AI development with score 5.3.",
+      "summary_zh": "Simon Willison 报道：datasette-agent-sandbox 0.1a0，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "source_type": "rss",
+      "content": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "published": "2026-12-15T18:00:00+00:00",
+      "published_dt": "2026-12-15T18:00:00+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Google"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "A more helpful creative agent in Google Flow (Google AI Blog) highlights a notable AI development with score 5.3.",
+      "summary_zh": "Google AI Blog 报道：A more helpful creative agent in Google Flow，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-16T03:26:39+00:00",
+      "published_dt": "2026-12-16T03:26:39+00:00",
+      "hn_score": 240,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "AI attack tools are making margin calls on tech debt (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：AI attack tools are making margin calls on tech debt，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50911359",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-15T21:57:34+00:00",
+      "published_dt": "2026-12-15T21:57:34+00:00",
+      "hn_score": 255,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "AI was cheap until we couldn't work without it (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：AI was cheap until we couldn't work without it，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3199191",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "published": "2026-12-15T20:49:47+00:00",
+      "published_dt": "2026-12-15T20:49:47+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "A new kind of cyberattack is targeting coding agents (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：A new kind of cyberattack is targeting coding agents，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3197985",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "published": "2026-12-15T20:28:45+00:00",
+      "published_dt": "2026-12-15T20:28:45+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Will a cuter robot get physical AI into homes faster? (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Will a cuter robot get physical AI into homes faster?，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3199101",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "published": "2026-12-15T19:48:51+00:00",
+      "published_dt": "2026-12-15T19:48:51+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "AI agents are running into a busywork problem (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：AI agents are running into a busywork problem，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50906767",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-15T16:19:24+00:00",
+      "published_dt": "2026-12-15T16:19:24+00:00",
+      "hn_score": 222,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50905666",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-15T14:53:47+00:00",
+      "published_dt": "2026-12-15T14:53:47+00:00",
+      "hn_score": 443,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "Go Contributions in the LLM Era (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：Go Contributions in the LLM Era，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3198723",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "published": "2026-12-15T12:24:20+00:00",
+      "published_dt": "2026-12-15T12:24:20+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Claude now lets you create widgets on iOS and Android (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Claude now lets you create widgets on iOS and Android，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    }
+  ]
+}
