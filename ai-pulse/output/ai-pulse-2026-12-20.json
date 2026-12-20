@@ -1,0 +1,1058 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T03:29:08",
+  "stats": {
+    "total_items": 15,
+    "high_importance": 2,
+    "medium_importance": 13,
+    "categories_covered": 5
+  },
+  "top_stories": [
+    {
+      "id": "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2] Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16] Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational ",
+      "published": "2026-12-19T06:17:33+00:00",
+      "published_dt": "2026-12-19T06:17:33+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Google"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "agent",
+          "reasoning model",
+          "benchmark"
+        ]
+      },
+      "summary_en": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects (Nathan Lambert)",
+      "source_type": "rss",
+      "content": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research. This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is a narrow-minded notion of safety that reduces to “only we can be trusted to build and understand AI.” Subscribe nowIt is very important to grapple with how early of a kneecapping this is. We, as an industry, are well aware that AI’s diffusion is a hard puzzle that will take a long time. Over this holiday season, many of our family members are getting introduced to Meta’s Muse, Instinct, or Claude Code for the first time and prodded at why it’s the future. At this same time, progress in developing language models is taking off — AI assistance enables us to supervise more complex recipes and draw from a broader literature. These AI agents are becoming deeply embedded in our individual workflows, but more importantly, in how our society processes information and builds value. Through the next few years, AI models will rapidly evolve, making progress in numerous domains, and quite possibly become unrecognizable next to the ChatGPT models we started using 4 years ago. Anthropic hopes that the collective knowledge we have stops here, or is at least slowed dramatically, so they can use their advanced capabilities to “save the world” from AI’s risks.ShareAnthropic has decided that the understanding of these AI systems is too dangerous for anyone but themselves to hold. To amplify a post from alphaXiv — a startup building tools for better understanding and following AI research — Anthropic says “Much of the danger [in AI risks] comes from the risk of discoveries spreading,” which deserves to be interrogated right next to a quote from George Orwell’s dystopian 1984: “It is intolerable to us that an erroneous thought should exi",
+      "published": "2026-12-19T14:24:43+00:00",
+      "published_dt": "2026-12-19T14:24:43+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "Meta"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "diffusion",
+          "agent",
+          "safety"
+        ]
+      },
+      "summary_en": "Anthropic’s guardrails against open science will rapidly increase AI risk (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+      "summary_zh": "Interconnects (Nathan Lambert) 报道：Anthropic’s guardrails against open science will rapidly increase AI risk，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    }
+  ],
+  "categories": {
+    "技术突破": {
+      "name_en": "Technical Breakthroughs",
+      "emoji": "🔬",
+      "count": 3,
+      "items": [
+        {
+          "id": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+          "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "source_type": "rss",
+          "content": "In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timely LLM- and AI-related developments. I’ve collected a few of them here, including new open-weight LLM releases and some interesting developments on the proprietary LLM front.Last weekend, I joined a book club for a Q&A about Build a Reasoning Model (From Scratch). When the discussion turned to recent developments in LLM research, quite a few of the figures I’d shared on Substack Notes and elsewhere came in handy when answering some of the attendees’ questions.So, it occurred to me that if you read my main, monthly Ahead of AI articles I sent via email, you may have missed most of these smaller yet (hopefully) interesting notes. And I thought I’d try sending out a roundup like this about once a month, in addition to my regular technical articles.(There’s also a quick poll at the end. I’m curious whether you’d like to receive more of these roundups in addition to the regular articles.)Research Notes and ExperimentsI’ve listed the notes in chronological order since a few of them build on each other.By the way, if you’re reading this on the Substack website view of this article, you can use the table of contents on the left to jump to the topics you’re most interested in.Open October LLM Architecture Roundup (Nov 3)Catching up on the 10 (!) open LLM architecture releases from the past month. Quite a lot happened in October.I guess we can call it “Open October”!Kolibri-1 (78B): A notable model from Germany. Features classic Grouped Query Attention (GQA) and Sliding Window Attention (SWA) attention module.Ling 3.1 Flash (560B): Uses Kimi Delta Attention and the eighth uses gated Multi-head Latent Attention (MLA) inspired by DeepSeek.Muse Spark Open (816B): Besides Muse Glimmer, the first major open weight release from Meta (since Llama). Uses classic GQA + SWA but adds a LatentMoE.Nemotron 3.5 Super VL (120B): Combines Mamba-",
+          "published": "2026-12-19T12:51:30+00:00",
+          "published_dt": "2026-12-19T12:51:30+00:00",
+          "score": 7.7,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Meta",
+              "Figure",
+              "DeepSeek"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM",
+              "transformer",
+              "MoE",
+              "reasoning model"
+            ]
+          },
+          "summary_en": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap (Ahead of AI (Sebastian Raschka)) highlights a notable AI development with score 7.7.",
+          "summary_zh": "Ahead of AI (Sebastian Raschka) 报道：Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap，综合评分 7.7，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201736",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "published": "2026-12-19T20:05:57+00:00",
+          "published_dt": "2026-12-19T20:05:57+00:00",
+          "score": 6.6,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "safety"
+            ]
+          },
+          "summary_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? (TechCrunch AI) highlights a notable AI development with score 6.6.",
+          "summary_zh": "TechCrunch AI 报道：Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?，综合评分 6.6，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50970379",
+          "title": "Cancel Claude and Keep AI Research Open",
+          "url": "https://dumpclaude.com/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-19T21:29:21+00:00",
+          "published_dt": "2026-12-19T21:29:21+00:00",
+          "hn_score": 236,
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Cancel Claude and Keep AI Research Open (Hacker News) highlights a notable AI development with score 5.8.",
+          "summary_zh": "Hacker News 报道：Cancel Claude and Keep AI Research Open，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "投融资": {
+      "name_en": "Funding & Investment",
+      "emoji": "💰",
+      "count": 0,
+      "items": []
+    },
+    "创业公司": {
+      "name_en": "AI Startups",
+      "emoji": "🚀",
+      "count": 1,
+      "items": [
+        {
+          "id": "https://www.theverge.com/?p=1059453",
+          "title": "Of course AI can’t make GTA VI",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to … Read the full story at The Verge.",
+          "published": "2026-12-19T14:00:00+00:00",
+          "published_dt": "2026-12-19T14:00:00+00:00",
+          "score": 5.3,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "创业公司",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Of course AI can’t make GTA VI (The Verge AI) highlights a notable AI development with score 5.3.",
+          "summary_zh": "The Verge AI 报道：Of course AI can’t make GTA VI，综合评分 5.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "产品发布": {
+      "name_en": "Product Launches",
+      "emoji": "📦",
+      "count": 4,
+      "items": [
+        {
+          "id": "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+          "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2] Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16] Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational ",
+          "published": "2026-12-19T06:17:33+00:00",
+          "published_dt": "2026-12-19T06:17:33+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Google"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM",
+              "agent",
+              "reasoning model",
+              "benchmark"
+            ]
+          },
+          "summary_en": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod (Latent Space) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Latent Space 报道：[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "source": "Interconnects (Nathan Lambert)",
+          "source_type": "rss",
+          "content": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research. This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is a narrow-minded notion of safety that reduces to “only we can be trusted to build and understand AI.” Subscribe nowIt is very important to grapple with how early of a kneecapping this is. We, as an industry, are well aware that AI’s diffusion is a hard puzzle that will take a long time. Over this holiday season, many of our family members are getting introduced to Meta’s Muse, Instinct, or Claude Code for the first time and prodded at why it’s the future. At this same time, progress in developing language models is taking off — AI assistance enables us to supervise more complex recipes and draw from a broader literature. These AI agents are becoming deeply embedded in our individual workflows, but more importantly, in how our society processes information and builds value. Through the next few years, AI models will rapidly evolve, making progress in numerous domains, and quite possibly become unrecognizable next to the ChatGPT models we started using 4 years ago. Anthropic hopes that the collective knowledge we have stops here, or is at least slowed dramatically, so they can use their advanced capabilities to “save the world” from AI’s risks.ShareAnthropic has decided that the understanding of these AI systems is too dangerous for anyone but themselves to hold. To amplify a post from alphaXiv — a startup building tools for better understanding and following AI research — Anthropic says “Much of the danger [in AI risks] comes from the risk of discoveries spreading,” which deserves to be interrogated right next to a quote from George Orwell’s dystopian 1984: “It is intolerable to us that an erroneous thought should exi",
+          "published": "2026-12-19T14:24:43+00:00",
+          "published_dt": "2026-12-19T14:24:43+00:00",
+          "score": 8.5,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "Anthropic",
+              "Meta"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "diffusion",
+              "agent",
+              "safety"
+            ]
+          },
+          "summary_en": "Anthropic’s guardrails against open science will rapidly increase AI risk (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+          "summary_zh": "Interconnects (Nathan Lambert) 报道：Anthropic’s guardrails against open science will rapidly increase AI risk，综合评分 8.5，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50971112",
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-19T22:47:07+00:00",
+          "published_dt": "2026-12-19T22:47:07+00:00",
+          "hn_score": 508,
+          "score": 7.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Don't pay Claude API rates (Hacker News) highlights a notable AI development with score 7.3.",
+          "summary_zh": "Hacker News 报道：Don't pay Claude API rates，综合评分 7.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50962809",
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "url": "https://news.ycombinator.com/item?id=50962809",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code). I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix._Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._Has anyone resolved a similar registrar lockout issue?",
+          "published": "2026-12-19T08:04:59+00:00",
+          "published_dt": "2026-12-19T08:04:59+00:00",
+          "hn_score": 1103,
+          "score": 7.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Wix refunded my com domain transfer, locked my account, and now claims ownership (Hacker News) highlights a notable AI development with score 7.3.",
+          "summary_zh": "Hacker News 报道：Wix refunded my com domain transfer, locked my account, and now claims ownership，综合评分 7.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "行业动态": {
+      "name_en": "Industry Trends",
+      "emoji": "📊",
+      "count": 4,
+      "items": [
+        {
+          "id": "hn-50966598",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-19T16:14:51+00:00",
+          "published_dt": "2026-12-19T16:14:51+00:00",
+          "hn_score": 1736,
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "MIT + NO CLAUDE License (MITNC-1.0) (Hacker News) highlights a notable AI development with score 6.0.",
+          "summary_zh": "Hacker News 报道：MIT + NO CLAUDE License (MITNC-1.0)，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50965083",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "https://twitter.com/ylecun/status/2134295429923676256",
+          "published": "2026-12-19T14:06:24+00:00",
+          "published_dt": "2026-12-19T14:06:24+00:00",
+          "hn_score": 2118,
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Anthropic is becoming one of the greatest threats to scientific freedom (Hacker News) highlights a notable AI development with score 6.0.",
+          "summary_zh": "Hacker News 报道：Anthropic is becoming one of the greatest threats to scientific freedom，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50964854",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-19T13:39:22+00:00",
+          "published_dt": "2026-12-19T13:39:22+00:00",
+          "hn_score": 323,
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "safety"
+            ]
+          },
+          "summary_en": "Former employees say OpenAI and Anthropic prioritized winning over safety (Hacker News) highlights a notable AI development with score 5.8.",
+          "summary_zh": "Hacker News 报道：Former employees say OpenAI and Anthropic prioritized winning over safety，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201744",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "published": "2026-12-19T20:43:28+00:00",
+          "published_dt": "2026-12-19T20:43:28+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "开源生态": {
+      "name_en": "Open Source",
+      "emoji": "🌐",
+      "count": 3,
+      "items": [
+        {
+          "id": "github-sponsors-explore",
+          "title": "sponsors/explore",
+          "url": "https://github.com/sponsors/explore",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-20T03:29:05.842568+00:00",
+          "published_dt": "2026-12-20T03:29:05.842568+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "github-trending-developers",
+          "title": "trending/developers",
+          "url": "https://github.com/trending/developers",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-20T03:29:05.842568+00:00",
+          "published_dt": "2026-12-20T03:29:05.842568+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
+          "published": "2026-12-19T23:56:01+00:00",
+          "published_dt": "2026-12-19T23:56:01+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) (Simon Willison) highlights a notable AI development with score 6.1.",
+          "summary_zh": "Simon Willison 报道：How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    }
+  },
+  "all_items": [
+    {
+      "id": "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2] Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16] Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17] The live model handles the conversation GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes. OpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause. A few details from the new API docs worth highlighting: Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational ",
+      "published": "2026-12-19T06:17:33+00:00",
+      "published_dt": "2026-12-19T06:17:33+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Google"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "agent",
+          "reasoning model",
+          "benchmark"
+        ]
+      },
+      "summary_en": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects (Nathan Lambert)",
+      "source_type": "rss",
+      "content": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research. This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is a narrow-minded notion of safety that reduces to “only we can be trusted to build and understand AI.” Subscribe nowIt is very important to grapple with how early of a kneecapping this is. We, as an industry, are well aware that AI’s diffusion is a hard puzzle that will take a long time. Over this holiday season, many of our family members are getting introduced to Meta’s Muse, Instinct, or Claude Code for the first time and prodded at why it’s the future. At this same time, progress in developing language models is taking off — AI assistance enables us to supervise more complex recipes and draw from a broader literature. These AI agents are becoming deeply embedded in our individual workflows, but more importantly, in how our society processes information and builds value. Through the next few years, AI models will rapidly evolve, making progress in numerous domains, and quite possibly become unrecognizable next to the ChatGPT models we started using 4 years ago. Anthropic hopes that the collective knowledge we have stops here, or is at least slowed dramatically, so they can use their advanced capabilities to “save the world” from AI’s risks.ShareAnthropic has decided that the understanding of these AI systems is too dangerous for anyone but themselves to hold. To amplify a post from alphaXiv — a startup building tools for better understanding and following AI research — Anthropic says “Much of the danger [in AI risks] comes from the risk of discoveries spreading,” which deserves to be interrogated right next to a quote from George Orwell’s dystopian 1984: “It is intolerable to us that an erroneous thought should exi",
+      "published": "2026-12-19T14:24:43+00:00",
+      "published_dt": "2026-12-19T14:24:43+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "Meta"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "diffusion",
+          "agent",
+          "safety"
+        ]
+      },
+      "summary_en": "Anthropic’s guardrails against open science will rapidly increase AI risk (Interconnects (Nathan Lambert)) highlights a notable AI development with score 8.5.",
+      "summary_zh": "Interconnects (Nathan Lambert) 报道：Anthropic’s guardrails against open science will rapidly increase AI risk，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "source_type": "rss",
+      "content": "In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timely LLM- and AI-related developments. I’ve collected a few of them here, including new open-weight LLM releases and some interesting developments on the proprietary LLM front.Last weekend, I joined a book club for a Q&A about Build a Reasoning Model (From Scratch). When the discussion turned to recent developments in LLM research, quite a few of the figures I’d shared on Substack Notes and elsewhere came in handy when answering some of the attendees’ questions.So, it occurred to me that if you read my main, monthly Ahead of AI articles I sent via email, you may have missed most of these smaller yet (hopefully) interesting notes. And I thought I’d try sending out a roundup like this about once a month, in addition to my regular technical articles.(There’s also a quick poll at the end. I’m curious whether you’d like to receive more of these roundups in addition to the regular articles.)Research Notes and ExperimentsI’ve listed the notes in chronological order since a few of them build on each other.By the way, if you’re reading this on the Substack website view of this article, you can use the table of contents on the left to jump to the topics you’re most interested in.Open October LLM Architecture Roundup (Nov 3)Catching up on the 10 (!) open LLM architecture releases from the past month. Quite a lot happened in October.I guess we can call it “Open October”!Kolibri-1 (78B): A notable model from Germany. Features classic Grouped Query Attention (GQA) and Sliding Window Attention (SWA) attention module.Ling 3.1 Flash (560B): Uses Kimi Delta Attention and the eighth uses gated Multi-head Latent Attention (MLA) inspired by DeepSeek.Muse Spark Open (816B): Besides Muse Glimmer, the first major open weight release from Meta (since Llama). Uses classic GQA + SWA but adds a LatentMoE.Nemotron 3.5 Super VL (120B): Combines Mamba-",
+      "published": "2026-12-19T12:51:30+00:00",
+      "published_dt": "2026-12-19T12:51:30+00:00",
+      "score": 7.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Meta",
+          "Figure",
+          "DeepSeek"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "transformer",
+          "MoE",
+          "reasoning model"
+        ]
+      },
+      "summary_en": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap (Ahead of AI (Sebastian Raschka)) highlights a notable AI development with score 7.7.",
+      "summary_zh": "Ahead of AI (Sebastian Raschka) 报道：Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap，综合评分 7.7，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50971112",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-19T22:47:07+00:00",
+      "published_dt": "2026-12-19T22:47:07+00:00",
+      "hn_score": 508,
+      "score": 7.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Don't pay Claude API rates (Hacker News) highlights a notable AI development with score 7.3.",
+      "summary_zh": "Hacker News 报道：Don't pay Claude API rates，综合评分 7.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code). I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix._Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._Has anyone resolved a similar registrar lockout issue?",
+      "published": "2026-12-19T08:04:59+00:00",
+      "published_dt": "2026-12-19T08:04:59+00:00",
+      "hn_score": 1103,
+      "score": 7.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Wix refunded my com domain transfer, locked my account, and now claims ownership (Hacker News) highlights a notable AI development with score 7.3.",
+      "summary_zh": "Hacker News 报道：Wix refunded my com domain transfer, locked my account, and now claims ownership，综合评分 7.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-sponsors-explore",
+      "title": "sponsors/explore",
+      "url": "https://github.com/sponsors/explore",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-20T03:29:05.842568+00:00",
+      "published_dt": "2026-12-20T03:29:05.842568+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-trending-developers",
+      "title": "trending/developers",
+      "url": "https://github.com/trending/developers",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-20T03:29:05.842568+00:00",
+      "published_dt": "2026-12-20T03:29:05.842568+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201736",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "published": "2026-12-19T20:05:57+00:00",
+      "published_dt": "2026-12-19T20:05:57+00:00",
+      "score": 6.6,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "safety"
+        ]
+      },
+      "summary_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? (TechCrunch AI) highlights a notable AI development with score 6.6.",
+      "summary_zh": "TechCrunch AI 报道：Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?，综合评分 6.6，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
+      "published": "2026-12-19T23:56:01+00:00",
+      "published_dt": "2026-12-19T23:56:01+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) (Simon Willison) highlights a notable AI development with score 6.1.",
+      "summary_zh": "Simon Willison 报道：How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50966598",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-19T16:14:51+00:00",
+      "published_dt": "2026-12-19T16:14:51+00:00",
+      "hn_score": 1736,
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "MIT + NO CLAUDE License (MITNC-1.0) (Hacker News) highlights a notable AI development with score 6.0.",
+      "summary_zh": "Hacker News 报道：MIT + NO CLAUDE License (MITNC-1.0)，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "https://twitter.com/ylecun/status/2134295429923676256",
+      "published": "2026-12-19T14:06:24+00:00",
+      "published_dt": "2026-12-19T14:06:24+00:00",
+      "hn_score": 2118,
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Anthropic is becoming one of the greatest threats to scientific freedom (Hacker News) highlights a notable AI development with score 6.0.",
+      "summary_zh": "Hacker News 报道：Anthropic is becoming one of the greatest threats to scientific freedom，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50970379",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-19T21:29:21+00:00",
+      "published_dt": "2026-12-19T21:29:21+00:00",
+      "hn_score": 236,
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Cancel Claude and Keep AI Research Open (Hacker News) highlights a notable AI development with score 5.8.",
+      "summary_zh": "Hacker News 报道：Cancel Claude and Keep AI Research Open，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50964854",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-19T13:39:22+00:00",
+      "published_dt": "2026-12-19T13:39:22+00:00",
+      "hn_score": 323,
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "safety"
+        ]
+      },
+      "summary_en": "Former employees say OpenAI and Anthropic prioritized winning over safety (Hacker News) highlights a notable AI development with score 5.8.",
+      "summary_zh": "Hacker News 报道：Former employees say OpenAI and Anthropic prioritized winning over safety，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1059453",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to … Read the full story at The Verge.",
+      "published": "2026-12-19T14:00:00+00:00",
+      "published_dt": "2026-12-19T14:00:00+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "创业公司",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Of course AI can’t make GTA VI (The Verge AI) highlights a notable AI development with score 5.3.",
+      "summary_zh": "The Verge AI 报道：Of course AI can’t make GTA VI，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201744",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "published": "2026-12-19T20:43:28+00:00",
+      "published_dt": "2026-12-19T20:43:28+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    }
+  ]
+}
