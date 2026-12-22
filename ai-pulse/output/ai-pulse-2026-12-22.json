@@ -1,0 +1,2474 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T05:22:30",
+  "stats": {
+    "total_items": 38,
+    "high_importance": 6,
+    "medium_importance": 32,
+    "categories_covered": 6
+  },
+  "top_stories": [
+    {
+      "id": "urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View post on X ↗ While Fable 5.2 was still the #1 LLM in the world, both Gemini Neon and the universally welcomed GPT 6.3 Astra closed a LOT of that gap, so it was time to release one of two internal models that Anthropic had been hinting at having: Model 6 and Model 7 per Anthropic’s August and December risk updates. 10x drop in cost of intelligence Both models keep their predecessors' prices: Opus $4/$20 and Sonnet $2/$10 per million input/output tokens, with 1M context. On the Artificial Analysis Intelligence Index, Opus 5.6 takes first place at 65 (max). The cost at matched intelligence is more interesting - DRAMATIC efficiency gains from the previous minor generations: Opus 5.6 at low scores 59 at $1.42/task, versus Opus 5.5 at max (55 at $12.22/task)!!! Opus 5.6 at high matches GPT-6.3 Astra at max (61) for $2.20 vs $8.06/task. Sonnet 5.6 at xhigh scores 57 for $2.80/task. Where the costs overlap, lower-effort Opus is often the better deal. One of Anthropic's demos is a particularly good follow-up to last week's GPT unshredding story: Opus 5.6 solved a jigsaw via mouse and keyboard in 13–17 minutes on all five runs. Opus 5.5 finished none. In another demo, a simulated circuit board that doubled as an electric motor passed all automated design checks on three of five attempts. All in all, a very very good model, marred by an extremely vocal minority of researchers who disagree with the new prohibition against using these models for pretraining tasks. AI Twitter RecapTop Story: Claude Opus 5.6 and Sonnet 5.6 Launch Amid Safeguards BacklashWhat HappenedAnthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21—delivering major gains in coding, 3D simulation, and cost-efficiency—directly into the teeth of a developer boycott over its new restrictions on AI pretraining research.M",
+      "published": "2026-12-22T03:18:21+00:00",
+      "published_dt": "2026-12-22T03:18:21+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "SOTA"
+        ]
+      },
+      "summary_en": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic,",
+      "published": "2026-12-21T23:47:39+00:00",
+      "published_dt": "2026-12-21T23:47:39+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "safety"
+        ]
+      },
+      "summary_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (Simon Willison) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Simon Willison 报道：Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "urn:latent-space:post:post_76871f1a-0f3f-4456-a9a1-19e82e0fba6a",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Open video on YouTube ↗Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies. A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth. Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats. The 4-million-line chart the internet made fun of A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by",
+      "published": "2026-12-21T19:58:55+00:00",
+      "published_dt": "2026-12-21T19:58:55+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Y Combinator"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$2 million",
+          "$10 million"
+        ],
+        "technologies": [
+          "LLM",
+          "agent"
+        ]
+      },
+      "summary_en": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201163",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "published": "2026-12-21T17:00:00+00:00",
+      "published_dt": "2026-12-21T17:00:00+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$25 million",
+          "raised $25 million"
+        ],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "Earendil releases Pi Roam, an open source agentic operating system (TechCrunch AI) highlights a notable AI development with score 10.0.",
+      "summary_zh": "TechCrunch AI 报道：Earendil releases Pi Roam, an open source agentic operating system，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://news.crunchbase.com/?p=94543",
+      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "It’s been a big year for startup M&A, at least when it comes to dollars spent. Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. The increase signals that startup buyers are increasingly willing to write big checks for sought-after companies. Take the year’s largest startup M&A deal: SpaceX’s $60 billion purchase of AI coding startup Anysphere, the company behind Cursor. That deal alone accounts for 19% of this year’s disclosed deal value. Other buyers wrote some pretty big checks, too. AI chipmaker Nvidia agreed to pay $12.9 billion for open-source AI platform Hugging Face, while rival chipmaker AMD bought spatial AI startup World Labs for $8.2 billion. Payments giant Stripe also struck a $7.5 billion deal to buy AI model routing platform OpenRouter. Bigger checks, similar deal counts What’s interesting, though, is that despite the big jump in M&A spending, the number of startups getting acquired hasn’t changed all that much. As of mid-December, buyers had snapped up some 2,509 venture-backed startups globally this year, per Crunchbase data. That compares with 2,631 in all of 2025 and 2,290 in 2024. The increasingly competitive AI landscape likely has a lot to do with that. For companies vying for a bigger piece of the AI market, buying an established player can give them access to talent, technology and customers that could otherwise take years to amass. And clearly, some are willing to pay a pretty penny for that head start. The four AI deals mentioned above alone totaled $88.6 billion — nearly as much as the entire year-over-year increase in disclosed startup M&A spending. This surge could be driven by buyers increasingly looking to own more of the AI ecosystem. Nvidia and AMD, for example, are expanding beyond chips into AI software and models. Stripe’s OpenRouter d",
+      "published": "2026-12-21T12:00:37+00:00",
+      "published_dt": "2026-12-21T12:00:37+00:00",
+      "score": 8.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "NVIDIA",
+          "Hugging Face"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$320 billion",
+          "$228 billion",
+          "$113.1 billion",
+          "$60 billion",
+          "$12.9 billion",
+          "$8.2 billion",
+          "$7.5 billion",
+          "$88.6 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI (Crunchbase News) highlights a notable AI development with score 8.7.",
+      "summary_zh": "Crunchbase News 报道：Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI，综合评分 8.7，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    }
+  ],
+  "categories": {
+    "技术突破": {
+      "name_en": "Technical Breakthroughs",
+      "emoji": "🔬",
+      "count": 10,
+      "items": [
+        {
+          "id": "urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+          "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View post on X ↗ While Fable 5.2 was still the #1 LLM in the world, both Gemini Neon and the universally welcomed GPT 6.3 Astra closed a LOT of that gap, so it was time to release one of two internal models that Anthropic had been hinting at having: Model 6 and Model 7 per Anthropic’s August and December risk updates. 10x drop in cost of intelligence Both models keep their predecessors' prices: Opus $4/$20 and Sonnet $2/$10 per million input/output tokens, with 1M context. On the Artificial Analysis Intelligence Index, Opus 5.6 takes first place at 65 (max). The cost at matched intelligence is more interesting - DRAMATIC efficiency gains from the previous minor generations: Opus 5.6 at low scores 59 at $1.42/task, versus Opus 5.5 at max (55 at $12.22/task)!!! Opus 5.6 at high matches GPT-6.3 Astra at max (61) for $2.20 vs $8.06/task. Sonnet 5.6 at xhigh scores 57 for $2.80/task. Where the costs overlap, lower-effort Opus is often the better deal. One of Anthropic's demos is a particularly good follow-up to last week's GPT unshredding story: Opus 5.6 solved a jigsaw via mouse and keyboard in 13–17 minutes on all five runs. Opus 5.5 finished none. In another demo, a simulated circuit board that doubled as an electric motor passed all automated design checks on three of five attempts. All in all, a very very good model, marred by an extremely vocal minority of researchers who disagree with the new prohibition against using these models for pretraining tasks. AI Twitter RecapTop Story: Claude Opus 5.6 and Sonnet 5.6 Launch Amid Safeguards BacklashWhat HappenedAnthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21—delivering major gains in coding, 3D simulation, and cost-efficiency—directly into the teeth of a developer boycott over its new restrictions on AI pretraining research.M",
+          "published": "2026-12-22T03:18:21+00:00",
+          "published_dt": "2026-12-22T03:18:21+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM",
+              "SOTA"
+            ]
+          },
+          "summary_en": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy (Latent Space) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Latent Space 报道：[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic,",
+          "published": "2026-12-21T23:47:39+00:00",
+          "published_dt": "2026-12-21T23:47:39+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM",
+              "safety"
+            ]
+          },
+          "summary_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (Simon Willison) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Simon Willison 报道：Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1060317",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa … Read the full story at The Verge.",
+          "published": "2026-12-21T19:00:00+00:00",
+          "published_dt": "2026-12-21T19:00:00+00:00",
+          "score": 8.5,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Anthropic debuts new models with controversial restrictions on AI research (The Verge AI) highlights a notable AI development with score 8.5.",
+          "summary_zh": "The Verge AI 报道：Anthropic debuts new models with controversial restrictions on AI research，综合评分 8.5，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202001",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "published": "2026-12-21T18:13:37+00:00",
+          "published_dt": "2026-12-21T18:13:37+00:00",
+          "score": 7.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Google",
+              "DeepMind"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "safety"
+            ]
+          },
+          "summary_en": "Another AI employee leaves Google over frontier pacing concerns (TechCrunch AI) highlights a notable AI development with score 7.9.",
+          "summary_zh": "TechCrunch AI 报道：Another AI employee leaves Google over frontier pacing concerns，综合评分 7.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50996047",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "See also https://www.jonat.li/writing/share-your-traces",
+          "published": "2026-12-21T19:52:37+00:00",
+          "published_dt": "2026-12-21T19:52:37+00:00",
+          "hn_score": 590,
+          "score": 6.8,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM",
+              "agent"
+            ]
+          },
+          "summary_en": "Upload your agent logs to accelerate open-source LLM research (Hacker News) highlights a notable AI development with score 6.8.",
+          "summary_zh": "Hacker News 报道：Upload your agent logs to accelerate open-source LLM research，综合评分 6.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://openai.com/index/voyager",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "published": "2026-12-21T14:00:00+00:00",
+          "published_dt": "2026-12-21T14:00:00+00:00",
+          "score": 6.8,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Introducing OpenAI Voyager (OpenAI Blog) highlights a notable AI development with score 6.8.",
+          "summary_zh": "OpenAI Blog 报道：Introducing OpenAI Voyager，综合评分 6.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+          "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "source_type": "rss",
+          "content": "Hi, I’m Sebastian Raschka. Welcome to the first episode of Ahead of AI to Go!I’m planning to experiment a bit with this podcast. But to start with, I thought I’d tell you a few short technical tales from my Ahead of AI articles in case you’d like to learn something on your way to work or while you’re out for a walk.For example, when Qwen4 came out, I thought I had a pretty good idea of how much RAM I’d need to run it on my DGX Spark. I’d already run Qwen3.6, and both models have 35B-A3B in their names. Well, just loading Qwen4 took about 12 GB more. And I hadn’t even entered a prompt yet.I also talk about looped transformers and how I estimated the gap between open-weight and proprietary LLMs.On a more personal note, I’ve been trying to do a bit less multitasking. So in the morning, I make myself a cup of tea and try to spend 45 minutes just reading. (I do have an AI agent that puts the articles on my e-reader.)You can find the figures and measurements in my December 2026 LLM Research Roundup.LLM Architecture Gallery and LLM Memory CalculatorCoding the KV Cache in LLMsGPT-6 Astra, Looped Transformers, and Hidden Reasoning and Inkling 2 MiniHow far behind are open-weight models? and Kimi K3.1 Pro vs. DeepSeek V4.1 FlashAhead of AI, Build a Large Language Model (From Scratch) and Build a Reasoning Model (From Scratch)",
+          "published": "2026-12-21T22:53:28+00:00",
+          "published_dt": "2026-12-21T22:53:28+00:00",
+          "score": 6.4,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Figure",
+              "DeepSeek"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM",
+              "transformer",
+              "agent",
+              "reasoning model"
+            ]
+          },
+          "summary_en": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap (Ahead of AI (Sebastian Raschka)) highlights a notable AI development with score 6.4.",
+          "summary_zh": "Ahead of AI (Sebastian Raschka) 报道：Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap，综合评分 6.4，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-51000903",
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\"",
+          "published": "2026-12-22T02:25:42+00:00",
+          "published_dt": "2026-12-22T02:25:42+00:00",
+          "hn_score": 126,
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Anthropic and Opus 5.6 safeguards block researching your own family tree (Hacker News) highlights a notable AI development with score 6.1.",
+          "summary_zh": "Hacker News 报道：Anthropic and Opus 5.6 safeguards block researching your own family tree，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-50999499",
+          "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+          "url": "https://twitter.com/littmath/status/2135122318204526837",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-21T23:59:00+00:00",
+          "published_dt": "2026-12-21T23:59:00+00:00",
+          "hn_score": 304,
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Opus 5.6 blocks any research in number theory and algebraic geometry (Hacker News) highlights a notable AI development with score 5.8.",
+          "summary_zh": "Hacker News 报道：Opus 5.6 blocks any research in number theory and algebraic geometry，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201834",
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "published": "2026-12-21T14:34:10+00:00",
+          "published_dt": "2026-12-21T14:34:10+00:00",
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Perplexity"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots (TechCrunch AI) highlights a notable AI development with score 5.8.",
+          "summary_zh": "TechCrunch AI 报道：OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "投融资": {
+      "name_en": "Funding & Investment",
+      "emoji": "💰",
+      "count": 3,
+      "items": [
+        {
+          "id": "urn:latent-space:post:post_76871f1a-0f3f-4456-a9a1-19e82e0fba6a",
+          "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+          "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "Open video on YouTube ↗Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies. A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth. Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats. The 4-million-line chart the internet made fun of A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by",
+          "published": "2026-12-21T19:58:55+00:00",
+          "published_dt": "2026-12-21T19:58:55+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "Y Combinator"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$2 million",
+              "$10 million"
+            ],
+            "technologies": [
+              "LLM",
+              "agent"
+            ]
+          },
+          "summary_en": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator (Latent Space) highlights a notable AI development with score 10.0.",
+          "summary_zh": "Latent Space 报道：How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201163",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "published": "2026-12-21T17:00:00+00:00",
+          "published_dt": "2026-12-21T17:00:00+00:00",
+          "score": 10.0,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 3,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [
+              "$25 million",
+              "raised $25 million"
+            ],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "Earendil releases Pi Roam, an open source agentic operating system (TechCrunch AI) highlights a notable AI development with score 10.0.",
+          "summary_zh": "TechCrunch AI 报道：Earendil releases Pi Roam, an open source agentic operating system，综合评分 10.0，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://news.crunchbase.com/?p=94543",
+          "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+          "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+          "source": "Crunchbase News",
+          "source_type": "rss",
+          "content": "It’s been a big year for startup M&A, at least when it comes to dollars spent. Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. The increase signals that startup buyers are increasingly willing to write big checks for sought-after companies. Take the year’s largest startup M&A deal: SpaceX’s $60 billion purchase of AI coding startup Anysphere, the company behind Cursor. That deal alone accounts for 19% of this year’s disclosed deal value. Other buyers wrote some pretty big checks, too. AI chipmaker Nvidia agreed to pay $12.9 billion for open-source AI platform Hugging Face, while rival chipmaker AMD bought spatial AI startup World Labs for $8.2 billion. Payments giant Stripe also struck a $7.5 billion deal to buy AI model routing platform OpenRouter. Bigger checks, similar deal counts What’s interesting, though, is that despite the big jump in M&A spending, the number of startups getting acquired hasn’t changed all that much. As of mid-December, buyers had snapped up some 2,509 venture-backed startups globally this year, per Crunchbase data. That compares with 2,631 in all of 2025 and 2,290 in 2024. The increasingly competitive AI landscape likely has a lot to do with that. For companies vying for a bigger piece of the AI market, buying an established player can give them access to talent, technology and customers that could otherwise take years to amass. And clearly, some are willing to pay a pretty penny for that head start. The four AI deals mentioned above alone totaled $88.6 billion — nearly as much as the entire year-over-year increase in disclosed startup M&A spending. This surge could be driven by buyers increasingly looking to own more of the AI ecosystem. Nvidia and AMD, for example, are expanding beyond chips into AI software and models. Stripe’s OpenRouter d",
+          "published": "2026-12-21T12:00:37+00:00",
+          "published_dt": "2026-12-21T12:00:37+00:00",
+          "score": 8.7,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [
+              "NVIDIA",
+              "Hugging Face"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$320 billion",
+              "$228 billion",
+              "$113.1 billion",
+              "$60 billion",
+              "$12.9 billion",
+              "$8.2 billion",
+              "$7.5 billion",
+              "$88.6 billion"
+            ],
+            "technologies": []
+          },
+          "summary_en": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI (Crunchbase News) highlights a notable AI development with score 8.7.",
+          "summary_zh": "Crunchbase News 报道：Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI，综合评分 8.7，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "创业公司": {
+      "name_en": "AI Startups",
+      "emoji": "🚀",
+      "count": 1,
+      "items": [
+        {
+          "id": "urn:latent-space:post:pod_ep_01a298e4-0569-7131-9ab3-9186861ac98a",
+          "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "url": "https://latent.space/p/yc-ai/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are writing code again YC becoming an early customer of its own startups Building AI avatars of YC partners GPU access for YC startups and data centers in space How founders can go from zero to $2M ARR during a YC batch Why founders can now pivot several times in one batch Hard tech’s growing share of YC startups Chapters 0:00 Cold open0:48 Introducing Jared Friedman1:45 The viral YC codebase chart4:49 How YC built its internal software6:03 Inside Bookface12:43 Software tools for founders17:28 YC partners writing code20:57 YC as a customer24:38 AI avatars of YC partners36:37 GPU access43:19 StarCloud46:10 AI-native startup batches49:11 Faster pivots57:48 Agent Phone1:01:46 Hard tech’s rise Jared Friedman · Y Combinator",
+          "published": "2026-12-21T16:00:00+00:00",
+          "published_dt": "2026-12-21T16:00:00+00:00",
+          "score": 7.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "创业公司",
+          "entities": {
+            "companies": [
+              "Y Combinator"
+            ],
+            "people": [],
+            "funding_amounts": [
+              "$2M"
+            ],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed (Latent Space) highlights a notable AI development with score 7.9.",
+          "summary_zh": "Latent Space 报道：How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed，综合评分 7.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "产品发布": {
+      "name_en": "Product Launches",
+      "emoji": "📦",
+      "count": 7,
+      "items": [
+        {
+          "id": "https://www.theverge.com/?p=1060096",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns, Instinct appears to have circumvented some of thos … Read the full story at The Verge.",
+          "published": "2026-12-21T14:00:00+00:00",
+          "published_dt": "2026-12-21T14:00:00+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "Meta",
+              "Amazon"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "Instinct is the first AI agent given access to Amazon listings (The Verge AI) highlights a notable AI development with score 6.9.",
+          "summary_zh": "The Verge AI 报道：Instinct is the first AI agent given access to Amazon listings，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202086",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "published": "2026-12-21T21:35:40+00:00",
+          "published_dt": "2026-12-21T21:35:40+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "OpenAI is loosening restrictions on its models for cybersecurity pros (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：OpenAI is loosening restrictions on its models for cybersecurity pros，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201963",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Pricing will remain the same for both models.",
+          "published": "2026-12-21T19:30:00+00:00",
+          "published_dt": "2026-12-21T19:30:00+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：Anthropic releases new Sonnet and Opus models with enhanced 3D skills，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201974",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "published": "2026-12-21T18:05:35+00:00",
+          "published_dt": "2026-12-21T18:05:35+00:00",
+          "score": 6.3,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model (TechCrunch AI) highlights a notable AI development with score 6.3.",
+          "summary_zh": "TechCrunch AI 报道：OpenAI wants partners for GPT-Ada, a powerful unreleased AI model，综合评分 6.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+          "title": "Machines I Built in My Sleep",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+          "source": "One Useful Thing (Ethan Mollick)",
+          "source_type": "rss",
+          "content": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: “Figure out what I am typing. Then add the letters to the bottom of the video with cool animations.” It got the text right the first time by deciding how to analyze and animate the letters across the counter.This is a fascinating trick, and, like everything else I am going to show you, it has implications that extend far beyond what the AI does at first glance. When an AI can take a video and figure out what you are typing, or take drone footage and annotate it for safety concerns, there are fantastic opportunities for good (and obvious issues with surveillance). And the implications go beyond the task as you start to consider how much judgment these systems now exercise in how they accomplish their goals.It is also a sign of how quickly things are moving. In the last six weeks, Google, OpenAI, and Anthropic have each released new AI models, and all three say that AI is now helping them build the next AI. So we keep climbing the steep exponential curve of AI ability, and each release can do things the last one couldn’t. I think the best way to illustrate where that leaves us is to show you what I have done in just the last week or so with the extraordinary new Claude Opus 5.6, as well as close competitors GPT-6.3 Astra (apparently, obsolete as of this morning, less than a week after its release) and Gemini 4 Carbon1. I’ll start with projects I did for fun, and end with ambitious ones I did for work. As the projects get bigger, pay attention to how many choices the AI made on its own.A language model made of brass, a monster made of codeIf AIs are helping build the next AI, I wondered what one would build with almost no direction. I asked Claude Opus 5.6 to “build out the most incredible complicated machine: it should work! and do something minor (maybe as a parody of how LLMs take a h",
+          "published": "2026-12-21T19:38:51+00:00",
+          "published_dt": "2026-12-21T19:38:51+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Anthropic",
+              "Google",
+              "Figure"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM",
+              "safety"
+            ]
+          },
+          "summary_en": "Machines I Built in My Sleep (One Useful Thing (Ethan Mollick)) highlights a notable AI development with score 6.1.",
+          "summary_zh": "One Useful Thing (Ethan Mollick) 报道：Machines I Built in My Sleep，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "title": "Quoting Artificial Analysis",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic, claude, artificial-analysis, llm-pricing, generative-ai, ai, llms",
+          "published": "2026-12-21T23:59:32+00:00",
+          "published_dt": "2026-12-21T23:59:32+00:00",
+          "score": 5.3,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "Quoting Artificial Analysis (Simon Willison) highlights a notable AI development with score 5.3.",
+          "summary_zh": "Simon Willison 报道：Quoting Artificial Analysis，综合评分 5.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+          "title": "Datasette Files (Datasette Advent Day 21)",
+          "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+          "source": "Simon Willison",
+          "source_type": "rss",
+          "content": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube, datasette, datasette-lite",
+          "published": "2026-12-21T20:27:51+00:00",
+          "published_dt": "2026-12-21T20:27:51+00:00",
+          "score": 5.3,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "RAG"
+            ]
+          },
+          "summary_en": "Datasette Files (Datasette Advent Day 21) (Simon Willison) highlights a notable AI development with score 5.3.",
+          "summary_zh": "Simon Willison 报道：Datasette Files (Datasette Advent Day 21)，综合评分 5.3，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "行业动态": {
+      "name_en": "Industry Trends",
+      "emoji": "📊",
+      "count": 10,
+      "items": [
+        {
+          "id": "hn-50991352",
+          "title": "I hope Anthropic don’t bring an end to our luck",
+          "url": "https://simmsreeve.com/blog/lucky/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-21T14:47:45+00:00",
+          "published_dt": "2026-12-21T14:47:45+00:00",
+          "hn_score": 876,
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "Anthropic"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "I hope Anthropic don’t bring an end to our luck (Hacker News) highlights a notable AI development with score 6.0.",
+          "summary_zh": "Hacker News 报道：I hope Anthropic don’t bring an end to our luck，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://openai.com/index/gpt-ada-physics",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "published": "2026-12-21T06:00:00+00:00",
+          "published_dt": "2026-12-21T06:00:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "GPT-Ada helps physicists make progress on decades-old problems (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：GPT-Ada helps physicists make progress on decades-old problems，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://openai.com/index/next-generation-game-development",
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "OpenAI Blog",
+          "source_type": "rss",
+          "content": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "published": "2026-12-21T05:44:00+00:00",
+          "published_dt": "2026-12-21T05:44:00+00:00",
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "The next generation of game development (OpenAI Blog) highlights a notable AI development with score 6.0.",
+          "summary_zh": "OpenAI Blog 报道：The next generation of game development，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-51000839",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-22T02:18:16+00:00",
+          "published_dt": "2026-12-22T02:18:16+00:00",
+          "hn_score": 283,
+          "score": 5.8,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "Anthropic",
+              "DeepSeek"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "DeepSeek prices may be causing Anthropic to influence government regulations (Hacker News) highlights a notable AI development with score 5.8.",
+          "summary_zh": "Hacker News 报道：DeepSeek prices may be causing Anthropic to influence government regulations，综合评分 5.8，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-21T18:12:39+00:00",
+          "published_dt": "2026-12-21T18:12:39+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "Hugging Face Blog",
+          "source_type": "rss",
+          "content": "",
+          "published": "2026-12-21T17:08:49+00:00",
+          "published_dt": "2026-12-21T17:08:49+00:00",
+          "score": 5.5,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+          "summary_zh": "Hugging Face Blog 报道：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano，综合评分 5.5，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201977",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "published": "2026-12-21T21:55:48+00:00",
+          "published_dt": "2026-12-21T21:55:48+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "Microsoft"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202041",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "published": "2026-12-21T20:14:47+00:00",
+          "published_dt": "2026-12-21T20:14:47+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "Google"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201973",
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+          "published": "2026-12-21T17:42:29+00:00",
+          "published_dt": "2026-12-21T17:42:29+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "Google"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Proton takes on Google Translate with a privacy-focused translation service (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：Proton takes on Google Translate with a privacy-focused translation service，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201927",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "published": "2026-12-21T16:42:11+00:00",
+          "published_dt": "2026-12-21T16:42:11+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "开源生态": {
+      "name_en": "Open Source",
+      "emoji": "🌐",
+      "count": 2,
+      "items": [
+        {
+          "id": "github-sponsors-explore",
+          "title": "sponsors/explore",
+          "url": "https://github.com/sponsors/explore",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-22T05:22:26.763294+00:00",
+          "published_dt": "2026-12-22T05:22:26.763294+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "github-trending-developers",
+          "title": "trending/developers",
+          "url": "https://github.com/trending/developers",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-22T05:22:26.763294+00:00",
+          "published_dt": "2026-12-22T05:22:26.763294+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    }
+  },
+  "all_items": [
+    {
+      "id": "urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View post on X ↗ While Fable 5.2 was still the #1 LLM in the world, both Gemini Neon and the universally welcomed GPT 6.3 Astra closed a LOT of that gap, so it was time to release one of two internal models that Anthropic had been hinting at having: Model 6 and Model 7 per Anthropic’s August and December risk updates. 10x drop in cost of intelligence Both models keep their predecessors' prices: Opus $4/$20 and Sonnet $2/$10 per million input/output tokens, with 1M context. On the Artificial Analysis Intelligence Index, Opus 5.6 takes first place at 65 (max). The cost at matched intelligence is more interesting - DRAMATIC efficiency gains from the previous minor generations: Opus 5.6 at low scores 59 at $1.42/task, versus Opus 5.5 at max (55 at $12.22/task)!!! Opus 5.6 at high matches GPT-6.3 Astra at max (61) for $2.20 vs $8.06/task. Sonnet 5.6 at xhigh scores 57 for $2.80/task. Where the costs overlap, lower-effort Opus is often the better deal. One of Anthropic's demos is a particularly good follow-up to last week's GPT unshredding story: Opus 5.6 solved a jigsaw via mouse and keyboard in 13–17 minutes on all five runs. Opus 5.5 finished none. In another demo, a simulated circuit board that doubled as an electric motor passed all automated design checks on three of five attempts. All in all, a very very good model, marred by an extremely vocal minority of researchers who disagree with the new prohibition against using these models for pretraining tasks. AI Twitter RecapTop Story: Claude Opus 5.6 and Sonnet 5.6 Launch Amid Safeguards BacklashWhat HappenedAnthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21—delivering major gains in coding, 3D simulation, and cost-efficiency—directly into the teeth of a developer boycott over its new restrictions on AI pretraining research.M",
+      "published": "2026-12-22T03:18:21+00:00",
+      "published_dt": "2026-12-22T03:18:21+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "SOTA"
+        ]
+      },
+      "summary_en": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic,",
+      "published": "2026-12-21T23:47:39+00:00",
+      "published_dt": "2026-12-21T23:47:39+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "safety"
+        ]
+      },
+      "summary_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you (Simon Willison) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Simon Willison 报道：Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "urn:latent-space:post:post_76871f1a-0f3f-4456-a9a1-19e82e0fba6a",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Open video on YouTube ↗Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies. A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth. Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats. The 4-million-line chart the internet made fun of A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by",
+      "published": "2026-12-21T19:58:55+00:00",
+      "published_dt": "2026-12-21T19:58:55+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "Y Combinator"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$2 million",
+          "$10 million"
+        ],
+        "technologies": [
+          "LLM",
+          "agent"
+        ]
+      },
+      "summary_en": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator (Latent Space) highlights a notable AI development with score 10.0.",
+      "summary_zh": "Latent Space 报道：How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201163",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "published": "2026-12-21T17:00:00+00:00",
+      "published_dt": "2026-12-21T17:00:00+00:00",
+      "score": 10.0,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 3,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$25 million",
+          "raised $25 million"
+        ],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "Earendil releases Pi Roam, an open source agentic operating system (TechCrunch AI) highlights a notable AI development with score 10.0.",
+      "summary_zh": "TechCrunch AI 报道：Earendil releases Pi Roam, an open source agentic operating system，综合评分 10.0，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://news.crunchbase.com/?p=94543",
+      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+      "source": "Crunchbase News",
+      "source_type": "rss",
+      "content": "It’s been a big year for startup M&A, at least when it comes to dollars spent. Acquirers made more than $320 billion worth of disclosed-price venture-backed startup purchases by mid-December per Crunchbase data. That’s a 40.5% jump from nearly $228 billion in M&A deal value in 2025 and a 183% jump from $113.1 billion in 2024. The increase signals that startup buyers are increasingly willing to write big checks for sought-after companies. Take the year’s largest startup M&A deal: SpaceX’s $60 billion purchase of AI coding startup Anysphere, the company behind Cursor. That deal alone accounts for 19% of this year’s disclosed deal value. Other buyers wrote some pretty big checks, too. AI chipmaker Nvidia agreed to pay $12.9 billion for open-source AI platform Hugging Face, while rival chipmaker AMD bought spatial AI startup World Labs for $8.2 billion. Payments giant Stripe also struck a $7.5 billion deal to buy AI model routing platform OpenRouter. Bigger checks, similar deal counts What’s interesting, though, is that despite the big jump in M&A spending, the number of startups getting acquired hasn’t changed all that much. As of mid-December, buyers had snapped up some 2,509 venture-backed startups globally this year, per Crunchbase data. That compares with 2,631 in all of 2025 and 2,290 in 2024. The increasingly competitive AI landscape likely has a lot to do with that. For companies vying for a bigger piece of the AI market, buying an established player can give them access to talent, technology and customers that could otherwise take years to amass. And clearly, some are willing to pay a pretty penny for that head start. The four AI deals mentioned above alone totaled $88.6 billion — nearly as much as the entire year-over-year increase in disclosed startup M&A spending. This surge could be driven by buyers increasingly looking to own more of the AI ecosystem. Nvidia and AMD, for example, are expanding beyond chips into AI software and models. Stripe’s OpenRouter d",
+      "published": "2026-12-21T12:00:37+00:00",
+      "published_dt": "2026-12-21T12:00:37+00:00",
+      "score": 8.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [
+          "NVIDIA",
+          "Hugging Face"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$320 billion",
+          "$228 billion",
+          "$113.1 billion",
+          "$60 billion",
+          "$12.9 billion",
+          "$8.2 billion",
+          "$7.5 billion",
+          "$88.6 billion"
+        ],
+        "technologies": []
+      },
+      "summary_en": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI (Crunchbase News) highlights a notable AI development with score 8.7.",
+      "summary_zh": "Crunchbase News 报道：Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI，综合评分 8.7，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1060317",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa … Read the full story at The Verge.",
+      "published": "2026-12-21T19:00:00+00:00",
+      "published_dt": "2026-12-21T19:00:00+00:00",
+      "score": 8.5,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Anthropic debuts new models with controversial restrictions on AI research (The Verge AI) highlights a notable AI development with score 8.5.",
+      "summary_zh": "The Verge AI 报道：Anthropic debuts new models with controversial restrictions on AI research，综合评分 8.5，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3202001",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "published": "2026-12-21T18:13:37+00:00",
+      "published_dt": "2026-12-21T18:13:37+00:00",
+      "score": 7.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Google",
+          "DeepMind"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "safety"
+        ]
+      },
+      "summary_en": "Another AI employee leaves Google over frontier pacing concerns (TechCrunch AI) highlights a notable AI development with score 7.9.",
+      "summary_zh": "TechCrunch AI 报道：Another AI employee leaves Google over frontier pacing concerns，综合评分 7.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "urn:latent-space:post:pod_ep_01a298e4-0569-7131-9ab3-9186861ac98a",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are writing code again YC becoming an early customer of its own startups Building AI avatars of YC partners GPU access for YC startups and data centers in space How founders can go from zero to $2M ARR during a YC batch Why founders can now pivot several times in one batch Hard tech’s growing share of YC startups Chapters 0:00 Cold open0:48 Introducing Jared Friedman1:45 The viral YC codebase chart4:49 How YC built its internal software6:03 Inside Bookface12:43 Software tools for founders17:28 YC partners writing code20:57 YC as a customer24:38 AI avatars of YC partners36:37 GPU access43:19 StarCloud46:10 AI-native startup batches49:11 Faster pivots57:48 Agent Phone1:01:46 Hard tech’s rise Jared Friedman · Y Combinator",
+      "published": "2026-12-21T16:00:00+00:00",
+      "published_dt": "2026-12-21T16:00:00+00:00",
+      "score": 7.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "创业公司",
+      "entities": {
+        "companies": [
+          "Y Combinator"
+        ],
+        "people": [],
+        "funding_amounts": [
+          "$2M"
+        ],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed (Latent Space) highlights a notable AI development with score 7.9.",
+      "summary_zh": "Latent Space 报道：How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed，综合评分 7.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-sponsors-explore",
+      "title": "sponsors/explore",
+      "url": "https://github.com/sponsors/explore",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-22T05:22:26.763294+00:00",
+      "published_dt": "2026-12-22T05:22:26.763294+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-trending-developers",
+      "title": "trending/developers",
+      "url": "https://github.com/trending/developers",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-22T05:22:26.763294+00:00",
+      "published_dt": "2026-12-22T05:22:26.763294+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1060096",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns, Instinct appears to have circumvented some of thos … Read the full story at The Verge.",
+      "published": "2026-12-21T14:00:00+00:00",
+      "published_dt": "2026-12-21T14:00:00+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Meta",
+          "Amazon"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "Instinct is the first AI agent given access to Amazon listings (The Verge AI) highlights a notable AI development with score 6.9.",
+      "summary_zh": "The Verge AI 报道：Instinct is the first AI agent given access to Amazon listings，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50996047",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "See also https://www.jonat.li/writing/share-your-traces",
+      "published": "2026-12-21T19:52:37+00:00",
+      "published_dt": "2026-12-21T19:52:37+00:00",
+      "hn_score": 590,
+      "score": 6.8,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "agent"
+        ]
+      },
+      "summary_en": "Upload your agent logs to accelerate open-source LLM research (Hacker News) highlights a notable AI development with score 6.8.",
+      "summary_zh": "Hacker News 报道：Upload your agent logs to accelerate open-source LLM research，综合评分 6.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "published": "2026-12-21T14:00:00+00:00",
+      "published_dt": "2026-12-21T14:00:00+00:00",
+      "score": 6.8,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Introducing OpenAI Voyager (OpenAI Blog) highlights a notable AI development with score 6.8.",
+      "summary_zh": "OpenAI Blog 报道：Introducing OpenAI Voyager，综合评分 6.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "source_type": "rss",
+      "content": "Hi, I’m Sebastian Raschka. Welcome to the first episode of Ahead of AI to Go!I’m planning to experiment a bit with this podcast. But to start with, I thought I’d tell you a few short technical tales from my Ahead of AI articles in case you’d like to learn something on your way to work or while you’re out for a walk.For example, when Qwen4 came out, I thought I had a pretty good idea of how much RAM I’d need to run it on my DGX Spark. I’d already run Qwen3.6, and both models have 35B-A3B in their names. Well, just loading Qwen4 took about 12 GB more. And I hadn’t even entered a prompt yet.I also talk about looped transformers and how I estimated the gap between open-weight and proprietary LLMs.On a more personal note, I’ve been trying to do a bit less multitasking. So in the morning, I make myself a cup of tea and try to spend 45 minutes just reading. (I do have an AI agent that puts the articles on my e-reader.)You can find the figures and measurements in my December 2026 LLM Research Roundup.LLM Architecture Gallery and LLM Memory CalculatorCoding the KV Cache in LLMsGPT-6 Astra, Looped Transformers, and Hidden Reasoning and Inkling 2 MiniHow far behind are open-weight models? and Kimi K3.1 Pro vs. DeepSeek V4.1 FlashAhead of AI, Build a Large Language Model (From Scratch) and Build a Reasoning Model (From Scratch)",
+      "published": "2026-12-21T22:53:28+00:00",
+      "published_dt": "2026-12-21T22:53:28+00:00",
+      "score": 6.4,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Figure",
+          "DeepSeek"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "transformer",
+          "agent",
+          "reasoning model"
+        ]
+      },
+      "summary_en": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap (Ahead of AI (Sebastian Raschka)) highlights a notable AI development with score 6.4.",
+      "summary_zh": "Ahead of AI (Sebastian Raschka) 报道：Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap，综合评分 6.4，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3202086",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "published": "2026-12-21T21:35:40+00:00",
+      "published_dt": "2026-12-21T21:35:40+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "OpenAI is loosening restrictions on its models for cybersecurity pros (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：OpenAI is loosening restrictions on its models for cybersecurity pros，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201963",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Pricing will remain the same for both models.",
+      "published": "2026-12-21T19:30:00+00:00",
+      "published_dt": "2026-12-21T19:30:00+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：Anthropic releases new Sonnet and Opus models with enhanced 3D skills，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201974",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "published": "2026-12-21T18:05:35+00:00",
+      "published_dt": "2026-12-21T18:05:35+00:00",
+      "score": 6.3,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model (TechCrunch AI) highlights a notable AI development with score 6.3.",
+      "summary_zh": "TechCrunch AI 报道：OpenAI wants partners for GPT-Ada, a powerful unreleased AI model，综合评分 6.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-51000903",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\"",
+      "published": "2026-12-22T02:25:42+00:00",
+      "published_dt": "2026-12-22T02:25:42+00:00",
+      "hn_score": 126,
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Anthropic and Opus 5.6 safeguards block researching your own family tree (Hacker News) highlights a notable AI development with score 6.1.",
+      "summary_zh": "Hacker News 报道：Anthropic and Opus 5.6 safeguards block researching your own family tree，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "One Useful Thing (Ethan Mollick)",
+      "source_type": "rss",
+      "content": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: “Figure out what I am typing. Then add the letters to the bottom of the video with cool animations.” It got the text right the first time by deciding how to analyze and animate the letters across the counter.This is a fascinating trick, and, like everything else I am going to show you, it has implications that extend far beyond what the AI does at first glance. When an AI can take a video and figure out what you are typing, or take drone footage and annotate it for safety concerns, there are fantastic opportunities for good (and obvious issues with surveillance). And the implications go beyond the task as you start to consider how much judgment these systems now exercise in how they accomplish their goals.It is also a sign of how quickly things are moving. In the last six weeks, Google, OpenAI, and Anthropic have each released new AI models, and all three say that AI is now helping them build the next AI. So we keep climbing the steep exponential curve of AI ability, and each release can do things the last one couldn’t. I think the best way to illustrate where that leaves us is to show you what I have done in just the last week or so with the extraordinary new Claude Opus 5.6, as well as close competitors GPT-6.3 Astra (apparently, obsolete as of this morning, less than a week after its release) and Gemini 4 Carbon1. I’ll start with projects I did for fun, and end with ambitious ones I did for work. As the projects get bigger, pay attention to how many choices the AI made on its own.A language model made of brass, a monster made of codeIf AIs are helping build the next AI, I wondered what one would build with almost no direction. I asked Claude Opus 5.6 to “build out the most incredible complicated machine: it should work! and do something minor (maybe as a parody of how LLMs take a h",
+      "published": "2026-12-21T19:38:51+00:00",
+      "published_dt": "2026-12-21T19:38:51+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Figure"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "safety"
+        ]
+      },
+      "summary_en": "Machines I Built in My Sleep (One Useful Thing (Ethan Mollick)) highlights a notable AI development with score 6.1.",
+      "summary_zh": "One Useful Thing (Ethan Mollick) 报道：Machines I Built in My Sleep，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50991352",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-21T14:47:45+00:00",
+      "published_dt": "2026-12-21T14:47:45+00:00",
+      "hn_score": 876,
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "I hope Anthropic don’t bring an end to our luck (Hacker News) highlights a notable AI development with score 6.0.",
+      "summary_zh": "Hacker News 报道：I hope Anthropic don’t bring an end to our luck，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "published": "2026-12-21T06:00:00+00:00",
+      "published_dt": "2026-12-21T06:00:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "GPT-Ada helps physicists make progress on decades-old problems (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：GPT-Ada helps physicists make progress on decades-old problems，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI Blog",
+      "source_type": "rss",
+      "content": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "published": "2026-12-21T05:44:00+00:00",
+      "published_dt": "2026-12-21T05:44:00+00:00",
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "The next generation of game development (OpenAI Blog) highlights a notable AI development with score 6.0.",
+      "summary_zh": "OpenAI Blog 报道：The next generation of game development，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-51000839",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-22T02:18:16+00:00",
+      "published_dt": "2026-12-22T02:18:16+00:00",
+      "hn_score": 283,
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Anthropic",
+          "DeepSeek"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "DeepSeek prices may be causing Anthropic to influence government regulations (Hacker News) highlights a notable AI development with score 5.8.",
+      "summary_zh": "Hacker News 报道：DeepSeek prices may be causing Anthropic to influence government regulations，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50999499",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-21T23:59:00+00:00",
+      "published_dt": "2026-12-21T23:59:00+00:00",
+      "hn_score": 304,
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Opus 5.6 blocks any research in number theory and algebraic geometry (Hacker News) highlights a notable AI development with score 5.8.",
+      "summary_zh": "Hacker News 报道：Opus 5.6 blocks any research in number theory and algebraic geometry，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201834",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-21T14:34:10+00:00",
+      "published_dt": "2026-12-21T14:34:10+00:00",
+      "score": 5.8,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Perplexity"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots (TechCrunch AI) highlights a notable AI development with score 5.8.",
+      "summary_zh": "TechCrunch AI 报道：OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots，综合评分 5.8，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "source_type": "rss",
+      "content": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”Now, I’m always a bit hesitant to give advice. What worked for me when I learned to program doesn’t necessarily apply to someone starting out today. (I guess what I’m trying to say is that I’m afraid of giving bad advice.)In this particular case, though, my answer is yes. And I use coding agents all the time myself, for example, when I update my website.For one thing, I find it very useful to be able to read other people’s code. And as much as I like drawing LLM architecture figures, sometimes the few lines of code that implement an attention sink tell me more than a whole page of text and a figure.My short note on learning to code with agentsBuild a Reasoning Model (From Scratch)Subscribe to Ahead of AI",
+      "published": "2026-12-21T23:10:40+00:00",
+      "published_dt": "2026-12-21T23:10:40+00:00",
+      "score": 5.6,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Figure"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM",
+          "agent",
+          "reasoning model"
+        ]
+      },
+      "summary_en": "Is It Still Worth Learning to Code in the Age of AI? (Ahead of AI (Sebastian Raschka)) highlights a notable AI development with score 5.6.",
+      "summary_zh": "Ahead of AI (Sebastian Raschka) 报道：Is It Still Worth Learning to Code in the Age of AI?，综合评分 5.6，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1059554",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the namesake of the Decoder program. Nilay, thank you for joining us right before the holidays to talk all things Decoder from our fun audience here. Nilay Patel: It took me like four years to figure out how to say “big ideas and other problems.” It looks great on paper. It’s actually really hard to say. GO: Because there’s a pause built into it. So you’ve set up a performance. Nick and I have combed through the Decoder inbox from the past few months. This episode is a bunch of mailbag questions to give people a response to their thoughts and questions before the holiday season. Nilay, I thought we’d have Nick set us up for one of the biggest interviews you did this year with Mr. Bill Gates, famously of the Microsoft Corporation and the Gates Foundation. That is one of the biggest videos we put out all year on Decoder, with over a million views on YouTube — and by the way, if you’re not a YouTube subscriber, please subscribe. We are begging you, we would love to have you on the channel. We put out new stuff all the time there, Nilay’s Yaps, things like that. We got an email here, Nick, if you want to read this, just about some of the pushback. There’s a lot of feedback about this particular episode, and we got this one to go right here. Nick Statt: Yeah, it’s from Jay Madrel. He wrote in to say that he was congratulating you on keeping your temper with Bill Gates, who he found argumentative and condescending. He said he was surprised to hear Gates repeat Musk’s favorite line about AI ushering in an age of abundance for 20 years. He says he thinks this abundance trope is utter nonsense. He adds, “We’ve heard the same thing about washing machines and k",
+      "published": "2026-12-21T15:00:00+00:00",
+      "published_dt": "2026-12-21T15:00:00+00:00",
+      "score": 5.6,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "Microsoft",
+          "Figure"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI (The Verge AI) highlights a notable AI development with score 5.6.",
+      "summary_zh": "The Verge AI 报道：Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI，综合评分 5.6，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-21T18:12:39+00:00",
+      "published_dt": "2026-12-21T18:12:39+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "source_type": "rss",
+      "content": "",
+      "published": "2026-12-21T17:08:49+00:00",
+      "published_dt": "2026-12-21T17:08:49+00:00",
+      "score": 5.5,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano (Hugging Face Blog) highlights a notable AI development with score 5.5.",
+      "summary_zh": "Hugging Face Blog 报道：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano，综合评分 5.5，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic, claude, artificial-analysis, llm-pricing, generative-ai, ai, llms",
+      "published": "2026-12-21T23:59:32+00:00",
+      "published_dt": "2026-12-21T23:59:32+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "Anthropic"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "Quoting Artificial Analysis (Simon Willison) highlights a notable AI development with score 5.3.",
+      "summary_zh": "Simon Willison 报道：Quoting Artificial Analysis，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source": "Simon Willison",
+      "source_type": "rss",
+      "content": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube, datasette, datasette-lite",
+      "published": "2026-12-21T20:27:51+00:00",
+      "published_dt": "2026-12-21T20:27:51+00:00",
+      "score": 5.3,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "RAG"
+        ]
+      },
+      "summary_en": "Datasette Files (Datasette Advent Day 21) (Simon Willison) highlights a notable AI development with score 5.3.",
+      "summary_zh": "Simon Willison 报道：Datasette Files (Datasette Advent Day 21)，综合评分 5.3，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201977",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "published": "2026-12-21T21:55:48+00:00",
+      "published_dt": "2026-12-21T21:55:48+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Microsoft"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3202041",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "published": "2026-12-21T20:14:47+00:00",
+      "published_dt": "2026-12-21T20:14:47+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Google"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201973",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "published": "2026-12-21T17:42:29+00:00",
+      "published_dt": "2026-12-21T17:42:29+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Google"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Proton takes on Google Translate with a privacy-focused translation service (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Proton takes on Google Translate with a privacy-focused translation service，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201927",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "published": "2026-12-21T16:42:11+00:00",
+      "published_dt": "2026-12-21T16:42:11+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3201831",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "published": "2026-12-21T14:52:36+00:00",
+      "published_dt": "2026-12-21T14:52:36+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Amazon"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50989948",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-21T12:54:46+00:00",
+      "published_dt": "2026-12-21T12:54:46+00:00",
+      "hn_score": 348,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：Brain adapts to robotic 'Third Thumb' almost instantly, study finds，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-50989626",
+      "title": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-21T12:25:03+00:00",
+      "published_dt": "2026-12-21T12:25:03+00:00",
+      "hn_score": 228,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "I am not afraid for the future of mathematics (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：I am not afraid for the future of mathematics，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    }
+  ]
+}
