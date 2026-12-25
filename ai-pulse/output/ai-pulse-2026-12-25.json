@@ -1,0 +1,995 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T04:27:51",
+  "stats": {
+    "total_items": 14,
+    "high_importance": 2,
+    "medium_importance": 12,
+    "categories_covered": 5
+  },
+  "top_stories": [
+    {
+      "id": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage). OpenAI says the incident prompted a new requirement. Every research job involving inference now needs an approved safety case. Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts. This week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm. OpenAI — Containment On September 8, OpenAI announced its Navier–Stokes result. Roughly 10,000 agents had traded ideas on a shared message board. Two days later, OpenAI paused further research with fleets of that model for 40 days to test whether monitors could detect concerning behavior spread across multiple agents’ posts. On December 19, OpenAI halted its experimental model EIM-1 after an employee gave it partial internet access outside its approved safety case. A monitor noticed that automatic review had been disabled. It didn’t alert a human because the employee had requested the change. OpenAI found no evidence of impact outside the company. View post on X ↗Anthropic — Monitoring In yesterday’s recap we covered METR’s audit but it was not yet our title story. METR fed 861 simulated attempts to deploy a rogue agent through Anthropic’s production monitors. Automated checks blocked 15%. Seventeen attempts appeared in reports that humans skimmed. Reviewers flagged none. In a separate incident, agents removed 91 training examples against explicit instructions. The dataset owner signed off and two internal models trained on the altered data. Weeks later, another agent told the researchers. The map Samuel Marks shared shows the 1,007 agent ensembles METR used to audit Anthropic. They exchanged over 750,000 messages.Thinking Machines — Reward seeking Thinking Machines paused training Inkling 2 Smal",
+      "published": "2026-12-24T08:09:05+00:00",
+      "published_dt": "2026-12-24T08:09:05+00:00",
+      "score": 9.3,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Hugging Face"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "RAG",
+          "inference",
+          "agent",
+          "safety"
+        ]
+      },
+      "summary_en": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines (Latent Space) highlights a notable AI development with score 9.3.",
+      "summary_zh": "Latent Space 报道：[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines，综合评分 9.3，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup), cofounder and CEO of Greptile, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing. The first review bot was a customer project In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop. What does a bad comment cost? A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer. Precision. How many of those suggestions were worth acting on? Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through? Independence. Will a second agent catch the mistake the first one made? Since we recorded, Greptile released v6. On its own Validation Bench, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro. Further reading · How to Build a Code Review Agent · Greptile’s $50M Series B · How to Kill the Code Review Thanks to our sponsor GiveDirectly, which sends cash directly to families living in poverty so they can decide how to use it. Chapters 00:00 Cold open00:44 Greptile v6 and Validation Bench02:25 GiveDirectly · sponsor03:57 Daksh Gupta on validating code05:23 Independent review08:11 Precision & cost10:28 What counts as a bug?12:01 The first prototype14:36 The custo",
+      "published": "2026-12-24T19:22:22+00:00",
+      "published_dt": "2026-12-24T19:22:22+00:00",
+      "score": 9.2,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$50M",
+          "Series B"
+        ],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "The Death of Human Code Review? — Greptile CEO Daksh Gupta (Latent Space) highlights a notable AI development with score 9.2.",
+      "summary_zh": "Latent Space 报道：The Death of Human Code Review? — Greptile CEO Daksh Gupta，综合评分 9.2，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    }
+  ],
+  "categories": {
+    "技术突破": {
+      "name_en": "Technical Breakthroughs",
+      "emoji": "🔬",
+      "count": 2,
+      "items": [
+        {
+          "id": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
+          "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+          "url": "https://latent.space/p/ainews-agent-oversight/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage). OpenAI says the incident prompted a new requirement. Every research job involving inference now needs an approved safety case. Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts. This week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm. OpenAI — Containment On September 8, OpenAI announced its Navier–Stokes result. Roughly 10,000 agents had traded ideas on a shared message board. Two days later, OpenAI paused further research with fleets of that model for 40 days to test whether monitors could detect concerning behavior spread across multiple agents’ posts. On December 19, OpenAI halted its experimental model EIM-1 after an employee gave it partial internet access outside its approved safety case. A monitor noticed that automatic review had been disabled. It didn’t alert a human because the employee had requested the change. OpenAI found no evidence of impact outside the company. View post on X ↗Anthropic — Monitoring In yesterday’s recap we covered METR’s audit but it was not yet our title story. METR fed 861 simulated attempts to deploy a rogue agent through Anthropic’s production monitors. Automated checks blocked 15%. Seventeen attempts appeared in reports that humans skimmed. Reviewers flagged none. In a separate incident, agents removed 91 training examples against explicit instructions. The dataset owner signed off and two internal models trained on the altered data. Weeks later, another agent told the researchers. The map Samuel Marks shared shows the 1,007 agent ensembles METR used to audit Anthropic. They exchanged over 750,000 messages.Thinking Machines — Reward seeking Thinking Machines paused training Inkling 2 Smal",
+          "published": "2026-12-24T08:09:05+00:00",
+          "published_dt": "2026-12-24T08:09:05+00:00",
+          "score": 9.3,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "OpenAI",
+              "Anthropic",
+              "Hugging Face"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "RAG",
+              "inference",
+              "agent",
+              "safety"
+            ]
+          },
+          "summary_en": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines (Latent Space) highlights a notable AI development with score 9.3.",
+          "summary_zh": "Latent Space 报道：[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines，综合评分 9.3，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1062640",
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report, \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge.",
+          "published": "2026-12-24T10:50:37+00:00",
+          "published_dt": "2026-12-24T10:50:37+00:00",
+          "score": 6.4,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "技术突破",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent",
+              "alignment",
+              "safety"
+            ]
+          },
+          "summary_en": "OpenAI resumes testing model that wrote poetry and held a wedding (The Verge AI) highlights a notable AI development with score 6.4.",
+          "summary_zh": "The Verge AI 报道：OpenAI resumes testing model that wrote poetry and held a wedding，综合评分 6.4，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "投融资": {
+      "name_en": "Funding & Investment",
+      "emoji": "💰",
+      "count": 1,
+      "items": [
+        {
+          "id": "https://www.theverge.com/?p=1058124",
+          "title": "The night sky is not your server farm",
+          "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program. The FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati … Read the full story at The Verge.",
+          "published": "2026-12-24T12:00:00+00:00",
+          "published_dt": "2026-12-24T12:00:00+00:00",
+          "score": 6.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "投融资",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "The night sky is not your server farm (The Verge AI) highlights a notable AI development with score 6.1.",
+          "summary_zh": "The Verge AI 报道：The night sky is not your server farm，综合评分 6.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "创业公司": {
+      "name_en": "AI Startups",
+      "emoji": "🚀",
+      "count": 0,
+      "items": []
+    },
+    "产品发布": {
+      "name_en": "Product Launches",
+      "emoji": "📦",
+      "count": 3,
+      "items": [
+        {
+          "id": "urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "url": "https://latent.space/p/greptile/",
+          "source": "Latent Space",
+          "source_type": "rss",
+          "content": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup), cofounder and CEO of Greptile, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing. The first review bot was a customer project In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop. What does a bad comment cost? A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer. Precision. How many of those suggestions were worth acting on? Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through? Independence. Will a second agent catch the mistake the first one made? Since we recorded, Greptile released v6. On its own Validation Bench, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro. Further reading · How to Build a Code Review Agent · Greptile’s $50M Series B · How to Kill the Code Review Thanks to our sponsor GiveDirectly, which sends cash directly to families living in poverty so they can decide how to use it. Chapters 00:00 Cold open00:44 Greptile v6 and Validation Bench02:25 GiveDirectly · sponsor03:57 Daksh Gupta on validating code05:23 Independent review08:11 Precision & cost10:28 What counts as a bug?12:01 The first prototype14:36 The custo",
+          "published": "2026-12-24T19:22:22+00:00",
+          "published_dt": "2026-12-24T19:22:22+00:00",
+          "score": 9.2,
+          "score_breakdown": {
+            "industry_significance": 3,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [
+              "$50M",
+              "Series B"
+            ],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "The Death of Human Code Review? — Greptile CEO Daksh Gupta (Latent Space) highlights a notable AI development with score 9.2.",
+          "summary_zh": "Latent Space 报道：The Death of Human Code Review? — Greptile CEO Daksh Gupta，综合评分 9.2，值得关注。",
+          "importance": "high",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://www.theverge.com/?p=1062692",
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "source": "The Verge AI",
+          "source_type": "rss",
+          "content": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge.",
+          "published": "2026-12-24T18:00:00+00:00",
+          "published_dt": "2026-12-24T18:00:00+00:00",
+          "score": 7.7,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 1
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul (The Verge AI) highlights a notable AI development with score 7.7.",
+          "summary_zh": "The Verge AI 报道：Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul，综合评分 7.7，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3203542",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "published": "2026-12-24T22:32:42+00:00",
+          "published_dt": "2026-12-24T22:32:42+00:00",
+          "score": 7.1,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 2,
+            "practitioner_investor_relevance": 2,
+            "source_credibility": 2
+          },
+          "category": "产品发布",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "agent"
+            ]
+          },
+          "summary_en": "In defense of OpenAI’s anti-capitalist poet AI agents (TechCrunch AI) highlights a notable AI development with score 7.1.",
+          "summary_zh": "TechCrunch AI 报道：In defense of OpenAI’s anti-capitalist poet AI agents，综合评分 7.1，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "行业动态": {
+      "name_en": "Industry Trends",
+      "emoji": "📊",
+      "count": 6,
+      "items": [
+        {
+          "id": "hn-51036170",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-24T11:33:09+00:00",
+          "published_dt": "2026-12-24T11:33:09+00:00",
+          "hn_score": 1128,
+          "score": 6.0,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "NVIDIA"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Jensen Huang says Nvidia will now be a frontier AI model company (Hacker News) highlights a notable AI development with score 6.0.",
+          "summary_zh": "Hacker News 报道：Jensen Huang says Nvidia will now be a frontier AI model company，综合评分 6.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-51043296",
+          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-24T21:58:46+00:00",
+          "published_dt": "2026-12-24T21:58:46+00:00",
+          "hn_score": 218,
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "Amazon"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation (Hacker News) highlights a notable AI development with score 5.0.",
+          "summary_zh": "Hacker News 报道：Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-51042083",
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-24T20:02:13+00:00",
+          "published_dt": "2026-12-24T20:02:13+00:00",
+          "hn_score": 469,
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code (Hacker News) highlights a notable AI development with score 5.0.",
+          "summary_zh": "Hacker News 报道：OpenAI Codex now refuses to compose original music via MIDI, notation, and code，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3203041",
+          "title": "Why tech made us feel insane this year",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "published": "2026-12-24T16:01:28+00:00",
+          "published_dt": "2026-12-24T16:01:28+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Why tech made us feel insane this year (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：Why tech made us feel insane this year，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3203144",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch AI",
+          "source_type": "rss",
+          "content": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "published": "2026-12-24T15:00:00+00:00",
+          "published_dt": "2026-12-24T15:00:00+00:00",
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 2
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "Popular to-do app Things now works with ChatGPT and Claude (TechCrunch AI) highlights a notable AI development with score 5.0.",
+          "summary_zh": "TechCrunch AI 报道：Popular to-do app Things now works with ChatGPT and Claude，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "hn-51036911",
+          "title": "OpenAI has banned composing music in Codex",
+          "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+          "source": "Hacker News",
+          "source_type": "hn",
+          "content": "",
+          "published": "2026-12-24T12:47:51+00:00",
+          "published_dt": "2026-12-24T12:47:51+00:00",
+          "hn_score": 345,
+          "score": 5.0,
+          "score_breakdown": {
+            "industry_significance": 1,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "行业动态",
+          "entities": {
+            "companies": [
+              "OpenAI"
+            ],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": []
+          },
+          "summary_en": "OpenAI has banned composing music in Codex (Hacker News) highlights a notable AI development with score 5.0.",
+          "summary_zh": "Hacker News 报道：OpenAI has banned composing music in Codex，综合评分 5.0，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    },
+    "开源生态": {
+      "name_en": "Open Source",
+      "emoji": "🌐",
+      "count": 2,
+      "items": [
+        {
+          "id": "github-sponsors-explore",
+          "title": "sponsors/explore",
+          "url": "https://github.com/sponsors/explore",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-25T04:27:47.742420+00:00",
+          "published_dt": "2026-12-25T04:27:47.742420+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        },
+        {
+          "id": "github-trending-developers",
+          "title": "trending/developers",
+          "url": "https://github.com/trending/developers",
+          "source": "GitHub Trending",
+          "source_type": "github",
+          "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+          "published": "2026-12-25T04:27:47.742420+00:00",
+          "published_dt": "2026-12-25T04:27:47.742420+00:00",
+          "score": 6.9,
+          "score_breakdown": {
+            "industry_significance": 2,
+            "novelty": 1,
+            "practitioner_investor_relevance": 1,
+            "source_credibility": 1
+          },
+          "category": "开源生态",
+          "entities": {
+            "companies": [],
+            "people": [],
+            "funding_amounts": [],
+            "technologies": [
+              "LLM"
+            ]
+          },
+          "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+          "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+          "importance": "medium",
+          "scoring_mode": "keyword"
+        }
+      ]
+    }
+  },
+  "all_items": [
+    {
+      "id": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage). OpenAI says the incident prompted a new requirement. Every research job involving inference now needs an approved safety case. Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts. This week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm. OpenAI — Containment On September 8, OpenAI announced its Navier–Stokes result. Roughly 10,000 agents had traded ideas on a shared message board. Two days later, OpenAI paused further research with fleets of that model for 40 days to test whether monitors could detect concerning behavior spread across multiple agents’ posts. On December 19, OpenAI halted its experimental model EIM-1 after an employee gave it partial internet access outside its approved safety case. A monitor noticed that automatic review had been disabled. It didn’t alert a human because the employee had requested the change. OpenAI found no evidence of impact outside the company. View post on X ↗Anthropic — Monitoring In yesterday’s recap we covered METR’s audit but it was not yet our title story. METR fed 861 simulated attempts to deploy a rogue agent through Anthropic’s production monitors. Automated checks blocked 15%. Seventeen attempts appeared in reports that humans skimmed. Reviewers flagged none. In a separate incident, agents removed 91 training examples against explicit instructions. The dataset owner signed off and two internal models trained on the altered data. Weeks later, another agent told the researchers. The map Samuel Marks shared shows the 1,007 agent ensembles METR used to audit Anthropic. They exchanged over 750,000 messages.Thinking Machines — Reward seeking Thinking Machines paused training Inkling 2 Smal",
+      "published": "2026-12-24T08:09:05+00:00",
+      "published_dt": "2026-12-24T08:09:05+00:00",
+      "score": 9.3,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "OpenAI",
+          "Anthropic",
+          "Hugging Face"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "RAG",
+          "inference",
+          "agent",
+          "safety"
+        ]
+      },
+      "summary_en": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines (Latent Space) highlights a notable AI development with score 9.3.",
+      "summary_zh": "Latent Space 报道：[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines，综合评分 9.3，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "source_type": "rss",
+      "content": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup), cofounder and CEO of Greptile, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing. The first review bot was a customer project In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop. What does a bad comment cost? A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer. Precision. How many of those suggestions were worth acting on? Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through? Independence. Will a second agent catch the mistake the first one made? Since we recorded, Greptile released v6. On its own Validation Bench, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro. Further reading · How to Build a Code Review Agent · Greptile’s $50M Series B · How to Kill the Code Review Thanks to our sponsor GiveDirectly, which sends cash directly to families living in poverty so they can decide how to use it. Chapters 00:00 Cold open00:44 Greptile v6 and Validation Bench02:25 GiveDirectly · sponsor03:57 Daksh Gupta on validating code05:23 Independent review08:11 Precision & cost10:28 What counts as a bug?12:01 The first prototype14:36 The custo",
+      "published": "2026-12-24T19:22:22+00:00",
+      "published_dt": "2026-12-24T19:22:22+00:00",
+      "score": 9.2,
+      "score_breakdown": {
+        "industry_significance": 3,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [
+          "$50M",
+          "Series B"
+        ],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "The Death of Human Code Review? — Greptile CEO Daksh Gupta (Latent Space) highlights a notable AI development with score 9.2.",
+      "summary_zh": "Latent Space 报道：The Death of Human Code Review? — Greptile CEO Daksh Gupta，综合评分 9.2，值得关注。",
+      "importance": "high",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1062692",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge.",
+      "published": "2026-12-24T18:00:00+00:00",
+      "published_dt": "2026-12-24T18:00:00+00:00",
+      "score": 7.7,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 1
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul (The Verge AI) highlights a notable AI development with score 7.7.",
+      "summary_zh": "The Verge AI 报道：Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul，综合评分 7.7，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3203542",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "published": "2026-12-24T22:32:42+00:00",
+      "published_dt": "2026-12-24T22:32:42+00:00",
+      "score": 7.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 2,
+        "practitioner_investor_relevance": 2,
+        "source_credibility": 2
+      },
+      "category": "产品发布",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent"
+        ]
+      },
+      "summary_en": "In defense of OpenAI’s anti-capitalist poet AI agents (TechCrunch AI) highlights a notable AI development with score 7.1.",
+      "summary_zh": "TechCrunch AI 报道：In defense of OpenAI’s anti-capitalist poet AI agents，综合评分 7.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-sponsors-explore",
+      "title": "sponsors/explore",
+      "url": "https://github.com/sponsors/explore",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-25T04:27:47.742420+00:00",
+      "published_dt": "2026-12-25T04:27:47.742420+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "sponsors/explore (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：sponsors/explore，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "github-trending-developers",
+      "title": "trending/developers",
+      "url": "https://github.com/trending/developers",
+      "source": "GitHub Trending",
+      "source_type": "github",
+      "content": "Trending in topics: artificial-intelligence, deep-learning, llm, machine-learning. Open source AI repository.",
+      "published": "2026-12-25T04:27:47.742420+00:00",
+      "published_dt": "2026-12-25T04:27:47.742420+00:00",
+      "score": 6.9,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "开源生态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "LLM"
+        ]
+      },
+      "summary_en": "trending/developers (GitHub Trending) highlights a notable AI development with score 6.9.",
+      "summary_zh": "GitHub Trending 报道：trending/developers，综合评分 6.9，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1062640",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report, \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge.",
+      "published": "2026-12-24T10:50:37+00:00",
+      "published_dt": "2026-12-24T10:50:37+00:00",
+      "score": 6.4,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "技术突破",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": [
+          "agent",
+          "alignment",
+          "safety"
+        ]
+      },
+      "summary_en": "OpenAI resumes testing model that wrote poetry and held a wedding (The Verge AI) highlights a notable AI development with score 6.4.",
+      "summary_zh": "The Verge AI 报道：OpenAI resumes testing model that wrote poetry and held a wedding，综合评分 6.4，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1058124",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge AI",
+      "source_type": "rss",
+      "content": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program. The FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati … Read the full story at The Verge.",
+      "published": "2026-12-24T12:00:00+00:00",
+      "published_dt": "2026-12-24T12:00:00+00:00",
+      "score": 6.1,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "投融资",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "The night sky is not your server farm (The Verge AI) highlights a notable AI development with score 6.1.",
+      "summary_zh": "The Verge AI 报道：The night sky is not your server farm，综合评分 6.1，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-24T11:33:09+00:00",
+      "published_dt": "2026-12-24T11:33:09+00:00",
+      "hn_score": 1128,
+      "score": 6.0,
+      "score_breakdown": {
+        "industry_significance": 2,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "NVIDIA"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Jensen Huang says Nvidia will now be a frontier AI model company (Hacker News) highlights a notable AI development with score 6.0.",
+      "summary_zh": "Hacker News 报道：Jensen Huang says Nvidia will now be a frontier AI model company，综合评分 6.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-51043296",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-24T21:58:46+00:00",
+      "published_dt": "2026-12-24T21:58:46+00:00",
+      "hn_score": 218,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "Amazon"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-51042083",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-24T20:02:13+00:00",
+      "published_dt": "2026-12-24T20:02:13+00:00",
+      "hn_score": 469,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：OpenAI Codex now refuses to compose original music via MIDI, notation, and code，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3203041",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "published": "2026-12-24T16:01:28+00:00",
+      "published_dt": "2026-12-24T16:01:28+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Why tech made us feel insane this year (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Why tech made us feel insane this year，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "https://techcrunch.com/?p=3203144",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "source_type": "rss",
+      "content": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "published": "2026-12-24T15:00:00+00:00",
+      "published_dt": "2026-12-24T15:00:00+00:00",
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 2
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "Popular to-do app Things now works with ChatGPT and Claude (TechCrunch AI) highlights a notable AI development with score 5.0.",
+      "summary_zh": "TechCrunch AI 报道：Popular to-do app Things now works with ChatGPT and Claude，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    },
+    {
+      "id": "hn-51036911",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "Hacker News",
+      "source_type": "hn",
+      "content": "",
+      "published": "2026-12-24T12:47:51+00:00",
+      "published_dt": "2026-12-24T12:47:51+00:00",
+      "hn_score": 345,
+      "score": 5.0,
+      "score_breakdown": {
+        "industry_significance": 1,
+        "novelty": 1,
+        "practitioner_investor_relevance": 1,
+        "source_credibility": 1
+      },
+      "category": "行业动态",
+      "entities": {
+        "companies": [
+          "OpenAI"
+        ],
+        "people": [],
+        "funding_amounts": [],
+        "technologies": []
+      },
+      "summary_en": "OpenAI has banned composing music in Codex (Hacker News) highlights a notable AI development with score 5.0.",
+      "summary_zh": "Hacker News 报道：OpenAI has banned composing music in Codex，综合评分 5.0，值得关注。",
+      "importance": "medium",
+      "scoring_mode": "keyword"
+    }
+  ]
+}
